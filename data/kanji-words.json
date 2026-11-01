@@ -1,0 +1,2274 @@
+[
+  {
+    "id": "kanji-set01-001-words",
+    "kanjiId": "kanji-set01-001",
+    "kanji": "行",
+    "onyomiImage": "assets/source/kanji-01-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-001-kun.jpg",
+    "words": [
+      {
+        "word": "行動",
+        "reading": "こうどう",
+        "meaning": "행동",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "은행",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "行事",
+        "reading": "ぎょうじ",
+        "meaning": "행사",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "行政",
+        "reading": "ぎょうせい",
+        "meaning": "행정",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "行列",
+        "reading": "ぎょうれつ",
+        "meaning": "행렬",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "行く",
+        "reading": "いく",
+        "meaning": "가다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "行う",
+        "reading": "おこなう",
+        "meaning": "행하다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 7
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-002-words",
+    "kanjiId": "kanji-set01-002",
+    "kanji": "来",
+    "onyomiImage": "assets/source/kanji-01-002-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-002-kun.jpg",
+    "words": [
+      {
+        "word": "未来",
+        "reading": "みらい",
+        "meaning": "미래",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "将来",
+        "reading": "しょうらい",
+        "meaning": "장래",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "来学期",
+        "reading": "らいがっき",
+        "meaning": "다음 학기",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "再来年",
+        "reading": "さらいねん",
+        "meaning": "내후년",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "来る",
+        "reading": "くる",
+        "meaning": "오다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 7
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-003-words",
+    "kanjiId": "kanji-set01-003",
+    "kanji": "休",
+    "onyomiImage": "assets/source/kanji-01-003-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-003-kun.jpg",
+    "words": [
+      {
+        "word": "休日",
+        "reading": "きゅうじつ",
+        "meaning": "휴일",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "連休",
+        "reading": "れんきゅう",
+        "meaning": "연휴",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "定休日",
+        "reading": "ていきゅうび",
+        "meaning": "정기 휴일",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "休む",
+        "reading": "やすむ",
+        "meaning": "쉬다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "meaning": "휴식",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "昼休み",
+        "reading": "ひるやすみ",
+        "meaning": "점심 시간",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "meaning": "여름방학",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 7
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-004-words",
+    "kanjiId": "kanji-set01-004",
+    "kanji": "体",
+    "onyomiImage": "assets/source/kanji-01-004-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-004-kun.jpg",
+    "words": [
+      {
+        "word": "体育",
+        "reading": "たいいく",
+        "meaning": "체육",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "全体",
+        "reading": "ぜんたい",
+        "meaning": "전체",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "体重",
+        "reading": "たいじゅう",
+        "meaning": "체중",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "体調",
+        "reading": "たいちょう",
+        "meaning": "몸 상태, 컨디션",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "meaning": "몸",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 7
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-005-words",
+    "kanjiId": "kanji-set01-005",
+    "kanji": "動",
+    "onyomiImage": "assets/source/kanji-01-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-005-kun.jpg",
+    "words": [
+      {
+        "word": "運動",
+        "reading": "うんどう",
+        "meaning": "운동",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "動物",
+        "reading": "どうぶつ",
+        "meaning": "동물",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "活動",
+        "reading": "かつどう",
+        "meaning": "활동",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "動く",
+        "reading": "うごく",
+        "meaning": "움직이다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "動かす",
+        "reading": "うごかす",
+        "meaning": "움직이게 하다, 작동시키다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 8
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-006-words",
+    "kanjiId": "kanji-set01-006",
+    "kanji": "働",
+    "onyomiImage": "assets/source/kanji-01-006-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-006-kun.jpg",
+    "words": [
+      {
+        "word": "労働",
+        "reading": "ろうどう",
+        "meaning": "노동",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "働く",
+        "reading": "はたらく",
+        "meaning": "일하다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 8
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-007-words",
+    "kanjiId": "kanji-set01-007",
+    "kanji": "通",
+    "onyomiImage": "assets/source/kanji-01-007-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-007-kun.jpg",
+    "words": [
+      {
+        "word": "交通",
+        "reading": "こうつう",
+        "meaning": "교통",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "通信",
+        "reading": "つうしん",
+        "meaning": "통신",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "通訳",
+        "reading": "つうやく",
+        "meaning": "통역",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "開通",
+        "reading": "かいつう",
+        "meaning": "개통",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "通過",
+        "reading": "つうか",
+        "meaning": "통과",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "通じる",
+        "reading": "つうじる",
+        "meaning": "통하다, 연결되다",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "通る",
+        "reading": "とおる",
+        "meaning": "지나가다, 뚫리다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "通す",
+        "reading": "とおす",
+        "meaning": "지나가게 하다, (길 따위를) 내다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "通う",
+        "reading": "かよう",
+        "meaning": "다니다, 왕래하다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 8
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-008-words",
+    "kanjiId": "kanji-set01-008",
+    "kanji": "痛",
+    "onyomiImage": "assets/source/kanji-01-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-008-kun.jpg",
+    "words": [
+      {
+        "word": "頭痛",
+        "reading": "ずつう",
+        "meaning": "두통",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "腹痛",
+        "reading": "ふくつう",
+        "meaning": "복통",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "痛い",
+        "reading": "いたい",
+        "meaning": "아프다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 8
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-009-words",
+    "kanjiId": "kanji-set01-009",
+    "kanji": "心",
+    "onyomiImage": "assets/source/kanji-01-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-009-kun.jpg",
+    "words": [
+      {
+        "word": "安心",
+        "reading": "あんしん",
+        "meaning": "안심",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "心配",
+        "reading": "しんぱい",
+        "meaning": "걱정",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "心臓",
+        "reading": "しんぞう",
+        "meaning": "심장",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "中心",
+        "reading": "ちゅうしん",
+        "meaning": "중심",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "心",
+        "reading": "こころ",
+        "meaning": "마음, 기분",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "下心",
+        "reading": "したごころ",
+        "meaning": "속마음",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 9
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-010-words",
+    "kanjiId": "kanji-set01-010",
+    "kanji": "必",
+    "onyomiImage": "assets/source/kanji-01-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-010-kun.jpg",
+    "words": [
+      {
+        "word": "必要",
+        "reading": "ひつよう",
+        "meaning": "필요",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "必ず",
+        "reading": "かならず",
+        "meaning": "반드시",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "必ずしも",
+        "reading": "かならずしも",
+        "meaning": "반드시 ~인 것은 (아니다)",
+        "readingType": "kunyomi",
+        "sourceMeaning": "반드시",
+        "editorNote": "원문은 반드시로 제시. 일반적인 부정 호응 용법을 뜻에 보충했습니다."
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 9
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-011-words",
+    "kanjiId": "kanji-set01-011",
+    "kanji": "切",
+    "onyomiImage": "assets/source/kanji-01-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-011-kun.jpg",
+    "words": [
+      {
+        "word": "大切だ",
+        "reading": "たいせつだ",
+        "meaning": "소중하다",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "切る",
+        "reading": "きる",
+        "meaning": "자르다, 끊다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "切れる",
+        "reading": "きれる",
+        "meaning": "끊어지다, (기한) 끝나다, (재고) 떨어지다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "切手",
+        "reading": "きって",
+        "meaning": "우표",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "切符",
+        "reading": "きっぷ",
+        "meaning": "표",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "思い切って",
+        "reading": "おもいきって",
+        "meaning": "결심하고, 마음껏",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 9
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-012-words",
+    "kanjiId": "kanji-set01-012",
+    "kanji": "割",
+    "onyomiImage": "assets/source/kanji-01-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-012-kun.jpg",
+    "words": [
+      {
+        "word": "分割払い",
+        "reading": "ぶんかつばらい",
+        "meaning": "분할 결제",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "割る",
+        "reading": "わる",
+        "meaning": "나누다, 깨다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "割れる",
+        "reading": "われる",
+        "meaning": "깨지다, 부서지다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "割引",
+        "reading": "わりびき",
+        "meaning": "할인",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "割合",
+        "reading": "わりあい",
+        "meaning": "비율",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "役割",
+        "reading": "やくわり",
+        "meaning": "역할",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 9
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set01-013-words",
+    "kanjiId": "kanji-set01-013",
+    "kanji": "重",
+    "onyomiImage": "assets/source/kanji-01-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-01-013-kun.jpg",
+    "words": [
+      {
+        "word": "体重",
+        "reading": "たいじゅう",
+        "meaning": "체중",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "重要",
+        "reading": "じゅうよう",
+        "meaning": "중요",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "重役",
+        "reading": "じゅうやく",
+        "meaning": "중역",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "重労働",
+        "reading": "じゅうろうどう",
+        "meaning": "중노동",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "貴重",
+        "reading": "きちょう",
+        "meaning": "귀중",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "尊重",
+        "reading": "そんちょう",
+        "meaning": "존중",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "慎重だ",
+        "reading": "しんちょうだ",
+        "meaning": "신중하다",
+        "readingType": "onyomi"
+      },
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaning": "무겁다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "口が重い",
+        "reading": "くちがおもい",
+        "meaning": "과묵하다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "重なる",
+        "reading": "かさなる",
+        "meaning": "겹치다, 포개어지다",
+        "readingType": "kunyomi"
+      },
+      {
+        "word": "重ねる",
+        "reading": "かさねる",
+        "meaning": "포개다, 거듭하다",
+        "readingType": "kunyomi"
+      }
+    ],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 10
+    },
+    "textTranscriptionComplete": true
+  },
+  {
+    "id": "kanji-set02-001-words",
+    "kanjiId": "kanji-set02-001",
+    "kanji": "果",
+    "onyomiImage": "assets/source/kanji-02-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-001-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 16
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-002-words",
+    "kanjiId": "kanji-set02-002",
+    "kanji": "葉",
+    "onyomiImage": "assets/source/kanji-02-002-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 16
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-003-words",
+    "kanjiId": "kanji-set02-003",
+    "kanji": "課",
+    "onyomiImage": "assets/source/kanji-02-003-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 16
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-004-words",
+    "kanjiId": "kanji-set02-004",
+    "kanji": "考",
+    "onyomiImage": "assets/source/kanji-02-004-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-004-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 16
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-005-words",
+    "kanjiId": "kanji-set02-005",
+    "kanji": "教",
+    "onyomiImage": "assets/source/kanji-02-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-005-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 16
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-006-words",
+    "kanjiId": "kanji-set02-006",
+    "kanji": "職",
+    "onyomiImage": "assets/source/kanji-02-006-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 17
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-007-words",
+    "kanjiId": "kanji-set02-007",
+    "kanji": "識",
+    "onyomiImage": "assets/source/kanji-02-007-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 17
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-008-words",
+    "kanjiId": "kanji-set02-008",
+    "kanji": "努",
+    "onyomiImage": "assets/source/kanji-02-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 17
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-009-words",
+    "kanjiId": "kanji-set02-009",
+    "kanji": "怒",
+    "onyomiImage": "assets/source/kanji-02-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 17
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-010-words",
+    "kanjiId": "kanji-set02-010",
+    "kanji": "治",
+    "onyomiImage": "assets/source/kanji-02-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 18
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-011-words",
+    "kanjiId": "kanji-set02-011",
+    "kanji": "直",
+    "onyomiImage": "assets/source/kanji-02-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-02-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 18
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-012-words",
+    "kanjiId": "kanji-set02-012",
+    "kanji": "念",
+    "onyomiImage": "assets/source/kanji-02-012-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 18
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set02-013-words",
+    "kanjiId": "kanji-set02-013",
+    "kanji": "画",
+    "onyomiImage": "assets/source/kanji-02-013-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 18
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-001-words",
+    "kanjiId": "kanji-set03-001",
+    "kanji": "待",
+    "onyomiImage": "assets/source/kanji-03-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-001-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 25
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-002-words",
+    "kanjiId": "kanji-set03-002",
+    "kanji": "持",
+    "onyomiImage": "assets/source/kanji-03-002-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-002-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 25
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-003-words",
+    "kanjiId": "kanji-set03-003",
+    "kanji": "時",
+    "onyomiImage": "assets/source/kanji-03-003-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-003-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 25
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-004-words",
+    "kanjiId": "kanji-set03-004",
+    "kanji": "受",
+    "onyomiImage": "assets/source/kanji-03-004-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-004-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 25
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-005-words",
+    "kanjiId": "kanji-set03-005",
+    "kanji": "授",
+    "onyomiImage": "assets/source/kanji-03-005-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 25
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-006-words",
+    "kanjiId": "kanji-set03-006",
+    "kanji": "製",
+    "onyomiImage": "assets/source/kanji-03-006-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 26
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-007-words",
+    "kanjiId": "kanji-set03-007",
+    "kanji": "制",
+    "onyomiImage": "assets/source/kanji-03-007-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 26
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-008-words",
+    "kanjiId": "kanji-set03-008",
+    "kanji": "止",
+    "onyomiImage": "assets/source/kanji-03-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 26
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-009-words",
+    "kanjiId": "kanji-set03-009",
+    "kanji": "政",
+    "onyomiImage": "assets/source/kanji-03-009-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 26
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-010-words",
+    "kanjiId": "kanji-set03-010",
+    "kanji": "配",
+    "onyomiImage": "assets/source/kanji-03-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 27
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-011-words",
+    "kanjiId": "kanji-set03-011",
+    "kanji": "物",
+    "onyomiImage": "assets/source/kanji-03-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 27
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-012-words",
+    "kanjiId": "kanji-set03-012",
+    "kanji": "家",
+    "onyomiImage": "assets/source/kanji-03-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-012-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 27
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-013-words",
+    "kanjiId": "kanji-set03-013",
+    "kanji": "集",
+    "onyomiImage": "assets/source/kanji-03-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-013-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 27
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-014-words",
+    "kanjiId": "kanji-set03-014",
+    "kanji": "落",
+    "onyomiImage": "assets/source/kanji-03-014-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-014-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 28
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set03-015-words",
+    "kanjiId": "kanji-set03-015",
+    "kanji": "実",
+    "onyomiImage": "assets/source/kanji-03-015-on.jpg",
+    "kunyomiImage": "assets/source/kanji-03-015-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 28
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-001-words",
+    "kanjiId": "kanji-set04-001",
+    "kanji": "売",
+    "onyomiImage": "assets/source/kanji-04-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-001-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 35
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-002-words",
+    "kanjiId": "kanji-set04-002",
+    "kanji": "続",
+    "onyomiImage": "assets/source/kanji-04-002-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-002-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 35
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-003-words",
+    "kanjiId": "kanji-set04-003",
+    "kanji": "楽",
+    "onyomiImage": "assets/source/kanji-04-003-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-003-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 35
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-004-words",
+    "kanjiId": "kanji-set04-004",
+    "kanji": "薬",
+    "onyomiImage": "assets/source/kanji-04-004-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-004-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 35
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-005-words",
+    "kanjiId": "kanji-set04-005",
+    "kanji": "親",
+    "onyomiImage": "assets/source/kanji-04-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-005-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 36
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-006-words",
+    "kanjiId": "kanji-set04-006",
+    "kanji": "新",
+    "onyomiImage": "assets/source/kanji-04-006-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-006-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 36
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-007-words",
+    "kanjiId": "kanji-set04-007",
+    "kanji": "違",
+    "onyomiImage": "assets/source/kanji-04-007-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-007-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 36
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-008-words",
+    "kanjiId": "kanji-set04-008",
+    "kanji": "偉",
+    "onyomiImage": "assets/source/kanji-04-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 36
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-009-words",
+    "kanjiId": "kanji-set04-009",
+    "kanji": "現",
+    "onyomiImage": "assets/source/kanji-04-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 37
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-010-words",
+    "kanjiId": "kanji-set04-010",
+    "kanji": "表",
+    "onyomiImage": "assets/source/kanji-04-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 37
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-011-words",
+    "kanjiId": "kanji-set04-011",
+    "kanji": "作",
+    "onyomiImage": "assets/source/kanji-04-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 37
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-012-words",
+    "kanjiId": "kanji-set04-012",
+    "kanji": "別",
+    "onyomiImage": "assets/source/kanji-04-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-012-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 37
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set04-013-words",
+    "kanjiId": "kanji-set04-013",
+    "kanji": "変",
+    "onyomiImage": "assets/source/kanji-04-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-04-013-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 38
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-001-words",
+    "kanjiId": "kanji-set05-001",
+    "kanji": "険",
+    "onyomiImage": "assets/source/kanji-05-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-001-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 45
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-002-words",
+    "kanjiId": "kanji-set05-002",
+    "kanji": "験",
+    "onyomiImage": "assets/source/kanji-05-002-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 45
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-003-words",
+    "kanjiId": "kanji-set05-003",
+    "kanji": "検",
+    "onyomiImage": "assets/source/kanji-05-003-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 45
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-004-words",
+    "kanjiId": "kanji-set05-004",
+    "kanji": "剣",
+    "onyomiImage": "assets/source/kanji-05-004-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 45
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-005-words",
+    "kanjiId": "kanji-set05-005",
+    "kanji": "形",
+    "onyomiImage": "assets/source/kanji-05-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-005-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 45
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-006-words",
+    "kanjiId": "kanji-set05-006",
+    "kanji": "型",
+    "onyomiImage": "assets/source/kanji-05-006-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-006-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 45
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-007-words",
+    "kanjiId": "kanji-set05-007",
+    "kanji": "返",
+    "onyomiImage": "assets/source/kanji-05-007-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-007-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 46
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-008-words",
+    "kanjiId": "kanji-set05-008",
+    "kanji": "反",
+    "onyomiImage": "assets/source/kanji-05-008-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 46
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-009-words",
+    "kanjiId": "kanji-set05-009",
+    "kanji": "住",
+    "onyomiImage": "assets/source/kanji-05-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 46
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-010-words",
+    "kanjiId": "kanji-set05-010",
+    "kanji": "主",
+    "onyomiImage": "assets/source/kanji-05-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 46
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-011-words",
+    "kanjiId": "kanji-set05-011",
+    "kanji": "注",
+    "onyomiImage": "assets/source/kanji-05-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 46
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-012-words",
+    "kanjiId": "kanji-set05-012",
+    "kanji": "決",
+    "onyomiImage": "assets/source/kanji-05-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-012-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 47
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-013-words",
+    "kanjiId": "kanji-set05-013",
+    "kanji": "結",
+    "onyomiImage": "assets/source/kanji-05-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-05-013-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 47
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-014-words",
+    "kanjiId": "kanji-set05-014",
+    "kanji": "番",
+    "onyomiImage": "assets/source/kanji-05-014-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 47
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-015-words",
+    "kanjiId": "kanji-set05-015",
+    "kanji": "予",
+    "onyomiImage": "assets/source/kanji-05-015-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 47
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set05-016-words",
+    "kanjiId": "kanji-set05-016",
+    "kanji": "式",
+    "onyomiImage": "assets/source/kanji-05-016-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 48
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-001-words",
+    "kanjiId": "kanji-set06-001",
+    "kanji": "類",
+    "onyomiImage": "assets/source/kanji-06-001-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 54
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-002-words",
+    "kanjiId": "kanji-set06-002",
+    "kanji": "数",
+    "onyomiImage": "assets/source/kanji-06-002-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-002-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 54
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-003-words",
+    "kanjiId": "kanji-set06-003",
+    "kanji": "度",
+    "onyomiImage": "assets/source/kanji-06-003-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 54
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-004-words",
+    "kanjiId": "kanji-set06-004",
+    "kanji": "席",
+    "onyomiImage": "assets/source/kanji-06-004-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 54
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-005-words",
+    "kanjiId": "kanji-set06-005",
+    "kanji": "遠",
+    "onyomiImage": "assets/source/kanji-06-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-005-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 55
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-006-words",
+    "kanjiId": "kanji-set06-006",
+    "kanji": "園",
+    "onyomiImage": "assets/source/kanji-06-006-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 55
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-007-words",
+    "kanjiId": "kanji-set06-007",
+    "kanji": "員",
+    "onyomiImage": "assets/source/kanji-06-007-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-007-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 55
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-008-words",
+    "kanjiId": "kanji-set06-008",
+    "kanji": "調",
+    "onyomiImage": "assets/source/kanji-06-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 55
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-009-words",
+    "kanjiId": "kanji-set06-009",
+    "kanji": "優",
+    "onyomiImage": "assets/source/kanji-06-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 56
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-010-words",
+    "kanjiId": "kanji-set06-010",
+    "kanji": "消",
+    "onyomiImage": "assets/source/kanji-06-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 56
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set06-011-words",
+    "kanjiId": "kanji-set06-011",
+    "kanji": "全",
+    "onyomiImage": "assets/source/kanji-06-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-06-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 56
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-001-words",
+    "kanjiId": "kanji-set07-001",
+    "kanji": "腹",
+    "onyomiImage": "assets/source/kanji-07-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-001-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 62
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-002-words",
+    "kanjiId": "kanji-set07-002",
+    "kanji": "復",
+    "onyomiImage": "assets/source/kanji-07-002-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 62
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-003-words",
+    "kanjiId": "kanji-set07-003",
+    "kanji": "複",
+    "onyomiImage": "assets/source/kanji-07-003-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 62
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-004-words",
+    "kanjiId": "kanji-set07-004",
+    "kanji": "感",
+    "onyomiImage": "assets/source/kanji-07-004-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 62
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-005-words",
+    "kanjiId": "kanji-set07-005",
+    "kanji": "減",
+    "onyomiImage": "assets/source/kanji-07-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-005-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 62
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-006-words",
+    "kanjiId": "kanji-set07-006",
+    "kanji": "付",
+    "onyomiImage": "assets/source/kanji-07-006-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-006-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 63
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-007-words",
+    "kanjiId": "kanji-set07-007",
+    "kanji": "代",
+    "onyomiImage": "assets/source/kanji-07-007-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-007-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 63
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-008-words",
+    "kanjiId": "kanji-set07-008",
+    "kanji": "定",
+    "onyomiImage": "assets/source/kanji-07-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 63
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-009-words",
+    "kanjiId": "kanji-set07-009",
+    "kanji": "幸",
+    "onyomiImage": "assets/source/kanji-07-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 63
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-010-words",
+    "kanjiId": "kanji-set07-010",
+    "kanji": "肉",
+    "onyomiImage": "assets/source/kanji-07-010-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 64
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-011-words",
+    "kanjiId": "kanji-set07-011",
+    "kanji": "過",
+    "onyomiImage": "assets/source/kanji-07-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 64
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set07-012-words",
+    "kanjiId": "kanji-set07-012",
+    "kanji": "場",
+    "onyomiImage": "assets/source/kanji-07-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-07-012-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 64
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-001-words",
+    "kanjiId": "kanji-set08-001",
+    "kanji": "青",
+    "onyomiImage": "assets/source/kanji-08-001-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-001-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 71
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-002-words",
+    "kanjiId": "kanji-set08-002",
+    "kanji": "晴",
+    "onyomiImage": "assets/source/kanji-08-002-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-002-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 71
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-003-words",
+    "kanjiId": "kanji-set08-003",
+    "kanji": "静",
+    "onyomiImage": "assets/source/kanji-08-003-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-003-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 71
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-004-words",
+    "kanjiId": "kanji-set08-004",
+    "kanji": "情",
+    "onyomiImage": "assets/source/kanji-08-004-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 71
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-005-words",
+    "kanjiId": "kanji-set08-005",
+    "kanji": "取",
+    "onyomiImage": "assets/source/kanji-08-005-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-005-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 72
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-006-words",
+    "kanjiId": "kanji-set08-006",
+    "kanji": "趣",
+    "onyomiImage": "assets/source/kanji-08-006-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 72
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-007-words",
+    "kanjiId": "kanji-set08-007",
+    "kanji": "最",
+    "onyomiImage": "assets/source/kanji-08-007-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-007-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 72
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-008-words",
+    "kanjiId": "kanji-set08-008",
+    "kanji": "望",
+    "onyomiImage": "assets/source/kanji-08-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 73
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-009-words",
+    "kanjiId": "kanji-set08-009",
+    "kanji": "忘",
+    "onyomiImage": "assets/source/kanji-08-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 73
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-010-words",
+    "kanjiId": "kanji-set08-010",
+    "kanji": "忙",
+    "onyomiImage": "assets/source/kanji-08-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 73
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-011-words",
+    "kanjiId": "kanji-set08-011",
+    "kanji": "亡",
+    "onyomiImage": "assets/source/kanji-08-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 73
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-012-words",
+    "kanjiId": "kanji-set08-012",
+    "kanji": "熱",
+    "onyomiImage": "assets/source/kanji-08-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-012-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 74
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-013-words",
+    "kanjiId": "kanji-set08-013",
+    "kanji": "初",
+    "onyomiImage": "assets/source/kanji-08-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-013-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 74
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-014-words",
+    "kanjiId": "kanji-set08-014",
+    "kanji": "業",
+    "onyomiImage": "assets/source/kanji-08-014-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 74
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set08-015-words",
+    "kanjiId": "kanji-set08-015",
+    "kanji": "所",
+    "onyomiImage": "assets/source/kanji-08-015-on.jpg",
+    "kunyomiImage": "assets/source/kanji-08-015-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 74
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-001-words",
+    "kanjiId": "kanji-set09-001",
+    "kanji": "義",
+    "onyomiImage": "assets/source/kanji-09-001-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 81
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-002-words",
+    "kanjiId": "kanji-set09-002",
+    "kanji": "議",
+    "onyomiImage": "assets/source/kanji-09-002-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 81
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-003-words",
+    "kanjiId": "kanji-set09-003",
+    "kanji": "儀",
+    "onyomiImage": "assets/source/kanji-09-003-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 81
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-004-words",
+    "kanjiId": "kanji-set09-004",
+    "kanji": "象",
+    "onyomiImage": "assets/source/kanji-09-004-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 81
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-005-words",
+    "kanjiId": "kanji-set09-005",
+    "kanji": "像",
+    "onyomiImage": "assets/source/kanji-09-005-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 81
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-006-words",
+    "kanjiId": "kanji-set09-006",
+    "kanji": "相",
+    "onyomiImage": "assets/source/kanji-09-006-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-006-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 82
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-007-words",
+    "kanjiId": "kanji-set09-007",
+    "kanji": "想",
+    "onyomiImage": "assets/source/kanji-09-007-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 82
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-008-words",
+    "kanjiId": "kanji-set09-008",
+    "kanji": "開",
+    "onyomiImage": "assets/source/kanji-09-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 82
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-009-words",
+    "kanjiId": "kanji-set09-009",
+    "kanji": "閉",
+    "onyomiImage": "assets/source/kanji-09-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 82
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-010-words",
+    "kanjiId": "kanji-set09-010",
+    "kanji": "経",
+    "onyomiImage": "assets/source/kanji-09-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 83
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-011-words",
+    "kanjiId": "kanji-set09-011",
+    "kanji": "冷",
+    "onyomiImage": "assets/source/kanji-09-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 83
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-012-words",
+    "kanjiId": "kanji-set09-012",
+    "kanji": "意",
+    "onyomiImage": "assets/source/kanji-09-012-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 83
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-013-words",
+    "kanjiId": "kanji-set09-013",
+    "kanji": "強",
+    "onyomiImage": "assets/source/kanji-09-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-013-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 83
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-014-words",
+    "kanjiId": "kanji-set09-014",
+    "kanji": "術",
+    "onyomiImage": "assets/source/kanji-09-014-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 84
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set09-015-words",
+    "kanjiId": "kanji-set09-015",
+    "kanji": "参",
+    "onyomiImage": "assets/source/kanji-09-015-on.jpg",
+    "kunyomiImage": "assets/source/kanji-09-015-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 84
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-001-words",
+    "kanjiId": "kanji-set10-001",
+    "kanji": "官",
+    "onyomiImage": "assets/source/kanji-10-001-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 91
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-002-words",
+    "kanjiId": "kanji-set10-002",
+    "kanji": "館",
+    "onyomiImage": "assets/source/kanji-10-002-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 91
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-003-words",
+    "kanjiId": "kanji-set10-003",
+    "kanji": "管",
+    "onyomiImage": "assets/source/kanji-10-003-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 91
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-004-words",
+    "kanjiId": "kanji-set10-004",
+    "kanji": "交",
+    "onyomiImage": "assets/source/kanji-10-004-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 91
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-005-words",
+    "kanjiId": "kanji-set10-005",
+    "kanji": "郊",
+    "onyomiImage": "assets/source/kanji-10-005-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 91
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-006-words",
+    "kanjiId": "kanji-set10-006",
+    "kanji": "校",
+    "onyomiImage": "assets/source/kanji-10-006-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 91
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-007-words",
+    "kanjiId": "kanji-set10-007",
+    "kanji": "績",
+    "onyomiImage": "assets/source/kanji-10-007-on.jpg",
+    "kunyomiImage": null,
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 92
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-008-words",
+    "kanjiId": "kanji-set10-008",
+    "kanji": "積",
+    "onyomiImage": "assets/source/kanji-10-008-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-008-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 92
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-009-words",
+    "kanjiId": "kanji-set10-009",
+    "kanji": "間",
+    "onyomiImage": "assets/source/kanji-10-009-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-009-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 92
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-010-words",
+    "kanjiId": "kanji-set10-010",
+    "kanji": "関",
+    "onyomiImage": "assets/source/kanji-10-010-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-010-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 92
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-011-words",
+    "kanjiId": "kanji-set10-011",
+    "kanji": "温",
+    "onyomiImage": "assets/source/kanji-10-011-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-011-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 93
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-012-words",
+    "kanjiId": "kanji-set10-012",
+    "kanji": "暖",
+    "onyomiImage": "assets/source/kanji-10-012-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-012-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 93
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-013-words",
+    "kanjiId": "kanji-set10-013",
+    "kanji": "明",
+    "onyomiImage": "assets/source/kanji-10-013-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-013-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 93
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-014-words",
+    "kanjiId": "kanji-set10-014",
+    "kanji": "苦",
+    "onyomiImage": "assets/source/kanji-10-014-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-014-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 93
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-015-words",
+    "kanjiId": "kanji-set10-015",
+    "kanji": "疲",
+    "onyomiImage": "assets/source/kanji-10-015-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-015-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 94
+    },
+    "textTranscriptionComplete": false
+  },
+  {
+    "id": "kanji-set10-016-words",
+    "kanjiId": "kanji-set10-016",
+    "kanji": "無",
+    "onyomiImage": "assets/source/kanji-10-016-on.jpg",
+    "kunyomiImage": "assets/source/kanji-10-016-kun.jpg",
+    "words": [],
+    "source": {
+      "file": "n3_kanji.pdf",
+      "pdfPage": 94
+    },
+    "textTranscriptionComplete": false
+  }
+]

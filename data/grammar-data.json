@@ -1,0 +1,7632 @@
+[
+  {
+    "id": "grammar-speed-001",
+    "level": "N3",
+    "pattern": "～あいだ(に)",
+    "meaning": "~동안(에), ~사이(에)",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_speedgrammer-p002.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_speedgrammer-p002.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～間に"
+    ]
+  },
+  {
+    "id": "grammar-speed-002",
+    "level": "N3",
+    "pattern": "～以上/～以下/～以内/～以外",
+    "meaning": "~이상/~이하/~이내/~이외",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_speedgrammer-p003.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_speedgrammer-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-003",
+    "level": "N3",
+    "pattern": "～一方(で)",
+    "meaning": "~하는 한편",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_speedgrammer-p004.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_speedgrammer-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-004",
+    "level": "N3",
+    "pattern": "～うちに/～ないうちに",
+    "meaning": "~하는 동안에, ~하기 전에",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_speedgrammer-p005.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_speedgrammer-p005.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～うちに",
+      "～ないうちに"
+    ]
+  },
+  {
+    "id": "grammar-speed-005",
+    "level": "N3",
+    "pattern": "～(よ)うと思う",
+    "meaning": "~하려고 생각하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_speedgrammer-p006.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_speedgrammer-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-006",
+    "level": "N3",
+    "pattern": "～(よ)うとする",
+    "meaning": "~하려고 하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_speedgrammer-p007.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_speedgrammer-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-007",
+    "level": "N3",
+    "pattern": "～おかげで/～おかげだ",
+    "meaning": "~덕분에/~덕분이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_speedgrammer-p008.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_speedgrammer-p008.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～おかげ(で)"
+    ]
+  },
+  {
+    "id": "grammar-speed-008",
+    "level": "N3",
+    "pattern": "～終わる",
+    "meaning": "다 ~하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_speedgrammer-p009.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_speedgrammer-p009.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～終わる"
+    ]
+  },
+  {
+    "id": "grammar-speed-009",
+    "level": "N3",
+    "pattern": "～がする",
+    "meaning": "소리·냄새·맛이 나다, 느낌이 들다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_speedgrammer-p010.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_speedgrammer-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-010",
+    "level": "N3",
+    "pattern": "～がっている",
+    "meaning": "~하게 여기고 있다, ~워 하고 있다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_speedgrammer-p011.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_speedgrammer-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-011",
+    "level": "N3",
+    "pattern": "～かというと/～かといえば",
+    "meaning": "~하는가 하면, ~인가 하면",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_speedgrammer-p012.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_speedgrammer-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-012",
+    "level": "N3",
+    "pattern": "必ずしも～ない",
+    "meaning": "반드시 ~인 것은 아니다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_speedgrammer-p013.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_speedgrammer-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-013",
+    "level": "N3",
+    "pattern": "～かもしれない",
+    "meaning": "~지도 모른다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_speedgrammer-p014.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_speedgrammer-p014.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～かもしれない"
+    ]
+  },
+  {
+    "id": "grammar-speed-014",
+    "level": "N3",
+    "pattern": "～くなる",
+    "meaning": "~해지다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_speedgrammer-p015.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_speedgrammer-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-015",
+    "level": "N3",
+    "pattern": "～くらい/～くらいだ",
+    "meaning": "~정도, ~정도이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 16,
+        "image": "assets/source/n3_speedgrammer-p016.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 16,
+        "image": "assets/source/n3_speedgrammer-p016.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-016",
+    "level": "N3",
+    "pattern": "～こと",
+    "meaning": "~일, ~것",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 17,
+        "image": "assets/source/n3_speedgrammer-p017.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 17,
+        "image": "assets/source/n3_speedgrammer-p017.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～こと",
+      "こと"
+    ]
+  },
+  {
+    "id": "grammar-speed-017",
+    "level": "N3",
+    "pattern": "～ことか",
+    "meaning": "~던가, ~인지",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 18,
+        "image": "assets/source/n3_speedgrammer-p018.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 18,
+        "image": "assets/source/n3_speedgrammer-p018.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-018",
+    "level": "N3",
+    "pattern": "～ことから",
+    "meaning": "~때문에, ~한 이유에서",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 19,
+        "image": "assets/source/n3_speedgrammer-p019.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 19,
+        "image": "assets/source/n3_speedgrammer-p019.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-019",
+    "level": "N3",
+    "pattern": "～ことができる",
+    "meaning": "~할 수 있다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 20,
+        "image": "assets/source/n3_speedgrammer-p020.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 20,
+        "image": "assets/source/n3_speedgrammer-p020.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-020",
+    "level": "N3",
+    "pattern": "可能形",
+    "meaning": "가능형",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 21,
+        "image": "assets/source/n3_speedgrammer-p021.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 21,
+        "image": "assets/source/n3_speedgrammer-p021.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-021",
+    "level": "N3",
+    "pattern": "～ことで",
+    "meaning": "~해서, ~로 인해",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 22,
+        "image": "assets/source/n3_speedgrammer-p022.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 22,
+        "image": "assets/source/n3_speedgrammer-p022.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-022",
+    "level": "N3",
+    "pattern": "～ことにする",
+    "meaning": "~하기로 하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 23,
+        "image": "assets/source/n3_speedgrammer-p023.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 23,
+        "image": "assets/source/n3_speedgrammer-p023.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ことにする"
+    ]
+  },
+  {
+    "id": "grammar-speed-023",
+    "level": "N3",
+    "pattern": "～ことになる/～ことになっている",
+    "meaning": "~하게 되다, ~하기로 되어 있다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 24,
+        "image": "assets/source/n3_speedgrammer-p024.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 24,
+        "image": "assets/source/n3_speedgrammer-p024.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ことになる",
+      "～ことになっている"
+    ]
+  },
+  {
+    "id": "grammar-speed-024",
+    "level": "N3",
+    "pattern": "～し",
+    "meaning": "~하고, ~하니까",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 25,
+        "image": "assets/source/n3_speedgrammer-p025.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 25,
+        "image": "assets/source/n3_speedgrammer-p025.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～し"
+    ]
+  },
+  {
+    "id": "grammar-speed-025",
+    "level": "N3",
+    "pattern": "～しか～ない",
+    "meaning": "~밖에 ~않다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 26,
+        "image": "assets/source/n3_speedgrammer-p026.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 26,
+        "image": "assets/source/n3_speedgrammer-p026.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-026",
+    "level": "N3",
+    "pattern": "～すぎる",
+    "meaning": "너무 ~하다, 지나치게 ~하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 27,
+        "image": "assets/source/n3_speedgrammer-p027.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 27,
+        "image": "assets/source/n3_speedgrammer-p027.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～過ぎる"
+    ]
+  },
+  {
+    "id": "grammar-speed-027",
+    "level": "N3",
+    "pattern": "～ずに/～ないで",
+    "meaning": "~하지 않고",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 28,
+        "image": "assets/source/n3_speedgrammer-p028.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 28,
+        "image": "assets/source/n3_speedgrammer-p028.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ないで",
+      "～ずに"
+    ]
+  },
+  {
+    "id": "grammar-speed-028",
+    "level": "N3",
+    "pattern": "～せいか/～せいで",
+    "meaning": "~탓인지, ~탓으로",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 29,
+        "image": "assets/source/n3_speedgrammer-p029.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 29,
+        "image": "assets/source/n3_speedgrammer-p029.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～せいか"
+    ]
+  },
+  {
+    "id": "grammar-speed-029",
+    "level": "N3",
+    "pattern": "～そうだ",
+    "meaning": "~한 듯하다, ~라고 한다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 31,
+        "image": "assets/source/n3_speedgrammer-p031.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 31,
+        "image": "assets/source/n3_speedgrammer-p031.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～そうだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-030",
+    "level": "N3",
+    "pattern": "～そうもない/～そうに(も)ない",
+    "meaning": "~할 것 같지도 않다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 32,
+        "image": "assets/source/n3_speedgrammer-p032.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 32,
+        "image": "assets/source/n3_speedgrammer-p032.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-031",
+    "level": "N3",
+    "pattern": "～だけで(は)なく/～ばかりで(は)なく/～ばかりか/～に限らず",
+    "meaning": "~뿐만 아니라",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 33,
+        "image": "assets/source/n3_speedgrammer-p033.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 33,
+        "image": "assets/source/n3_speedgrammer-p033.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～だけで(は)なく"
+    ]
+  },
+  {
+    "id": "grammar-speed-032",
+    "level": "N3",
+    "pattern": "～たことがある",
+    "meaning": "~한 적이 있다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 34,
+        "image": "assets/source/n3_speedgrammer-p034.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 34,
+        "image": "assets/source/n3_speedgrammer-p034.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～たことがある"
+    ]
+  },
+  {
+    "id": "grammar-speed-033",
+    "level": "N3",
+    "pattern": "～だって",
+    "meaning": "~(라)도, ~일지라도, ~래",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 35,
+        "image": "assets/source/n3_speedgrammer-p035.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 35,
+        "image": "assets/source/n3_speedgrammer-p035.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-034",
+    "level": "N3",
+    "pattern": "～たところだ",
+    "meaning": "막 ~한 참이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 36,
+        "image": "assets/source/n3_speedgrammer-p036.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 36,
+        "image": "assets/source/n3_speedgrammer-p036.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～たところだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-035",
+    "level": "N3",
+    "pattern": "～たばかり",
+    "meaning": "~한 지 얼마 안 됨",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 37,
+        "image": "assets/source/n3_speedgrammer-p037.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 37,
+        "image": "assets/source/n3_speedgrammer-p037.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-036",
+    "level": "N3",
+    "pattern": "～たび(に)",
+    "meaning": "~할 때마다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 38,
+        "image": "assets/source/n3_speedgrammer-p038.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 38,
+        "image": "assets/source/n3_speedgrammer-p038.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～たびに"
+    ]
+  },
+  {
+    "id": "grammar-speed-037",
+    "level": "N3",
+    "pattern": "～たまま/～まま",
+    "meaning": "~한 채로, ~대로",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 39,
+        "image": "assets/source/n3_speedgrammer-p039.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 39,
+        "image": "assets/source/n3_speedgrammer-p039.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～たまま"
+    ]
+  },
+  {
+    "id": "grammar-speed-038",
+    "level": "N3",
+    "pattern": "～ため(に)",
+    "meaning": "~하기 위해서, ~때문에",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 40,
+        "image": "assets/source/n3_speedgrammer-p040.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 40,
+        "image": "assets/source/n3_speedgrammer-p040.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ため(に)"
+    ]
+  },
+  {
+    "id": "grammar-speed-039",
+    "level": "N3",
+    "pattern": "～だろう",
+    "meaning": "~일 것이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 41,
+        "image": "assets/source/n3_speedgrammer-p041.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 41,
+        "image": "assets/source/n3_speedgrammer-p041.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-040",
+    "level": "N3",
+    "pattern": "～だろうと思う",
+    "meaning": "~(할) 것으로 생각하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 42,
+        "image": "assets/source/n3_speedgrammer-p042.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 42,
+        "image": "assets/source/n3_speedgrammer-p042.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～だろうと思う"
+    ]
+  },
+  {
+    "id": "grammar-speed-041",
+    "level": "N3",
+    "pattern": "～って",
+    "meaning": "~라고 하는, ~라고, ~란",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 43,
+        "image": "assets/source/n3_speedgrammer-p043.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 43,
+        "image": "assets/source/n3_speedgrammer-p043.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～って"
+    ]
+  },
+  {
+    "id": "grammar-speed-042",
+    "level": "N3",
+    "pattern": "～つもりだ",
+    "meaning": "~할 생각이다, ~할 작정이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 44,
+        "image": "assets/source/n3_speedgrammer-p044.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 44,
+        "image": "assets/source/n3_speedgrammer-p044.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～つもりだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-043",
+    "level": "N3",
+    "pattern": "～てある",
+    "meaning": "~해져 있다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 45,
+        "image": "assets/source/n3_speedgrammer-p045.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 45,
+        "image": "assets/source/n3_speedgrammer-p045.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てある"
+    ]
+  },
+  {
+    "id": "grammar-speed-044",
+    "level": "N3",
+    "pattern": "～ている",
+    "meaning": "~하고 있다, ~해져 있다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 46,
+        "image": "assets/source/n3_speedgrammer-p046.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 46,
+        "image": "assets/source/n3_speedgrammer-p046.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ている"
+    ]
+  },
+  {
+    "id": "grammar-speed-045",
+    "level": "N3",
+    "pattern": "～でいい",
+    "meaning": "~로 좋다, ~라도 괜찮다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 47,
+        "image": "assets/source/n3_speedgrammer-p047.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 47,
+        "image": "assets/source/n3_speedgrammer-p047.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-046",
+    "level": "N3",
+    "pattern": "～ておく",
+    "meaning": "~해 놓다, ~해 두다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 48,
+        "image": "assets/source/n3_speedgrammer-p048.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 48,
+        "image": "assets/source/n3_speedgrammer-p048.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ておく"
+    ]
+  },
+  {
+    "id": "grammar-speed-047",
+    "level": "N3",
+    "pattern": "～てから",
+    "meaning": "~하고 나서, ~한 뒤",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 49,
+        "image": "assets/source/n3_speedgrammer-p049.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 49,
+        "image": "assets/source/n3_speedgrammer-p049.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-048",
+    "level": "N3",
+    "pattern": "～てくる",
+    "meaning": "~하고 오다, ~해지다, ~하기 시작하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 50,
+        "image": "assets/source/n3_speedgrammer-p050.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 50,
+        "image": "assets/source/n3_speedgrammer-p050.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てくる"
+    ]
+  },
+  {
+    "id": "grammar-speed-049",
+    "level": "N3",
+    "pattern": "～てしまう",
+    "meaning": "~해 버리다, ~하고 말다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 51,
+        "image": "assets/source/n3_speedgrammer-p051.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 51,
+        "image": "assets/source/n3_speedgrammer-p051.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てしまう"
+    ]
+  },
+  {
+    "id": "grammar-speed-050",
+    "level": "N3",
+    "pattern": "～てほしい",
+    "meaning": "~해 주었으면 한다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 52,
+        "image": "assets/source/n3_speedgrammer-p052.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 52,
+        "image": "assets/source/n3_speedgrammer-p052.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てほしい"
+    ]
+  },
+  {
+    "id": "grammar-speed-051",
+    "level": "N3",
+    "pattern": "～てみる",
+    "meaning": "시험 삼아 ~해 보다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 53,
+        "image": "assets/source/n3_speedgrammer-p053.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 53,
+        "image": "assets/source/n3_speedgrammer-p053.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てみる"
+    ]
+  },
+  {
+    "id": "grammar-speed-052",
+    "level": "N3",
+    "pattern": "～ても",
+    "meaning": "~하더라도, ~해도, ~했지만",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 54,
+        "image": "assets/source/n3_speedgrammer-p054.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 54,
+        "image": "assets/source/n3_speedgrammer-p054.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-053",
+    "level": "N3",
+    "pattern": "～てもいい/～てもかまわない",
+    "meaning": "~해도 좋다, ~해도 상관없다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 55,
+        "image": "assets/source/n3_speedgrammer-p055.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 55,
+        "image": "assets/source/n3_speedgrammer-p055.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てもいい"
+    ]
+  },
+  {
+    "id": "grammar-speed-054",
+    "level": "N3",
+    "pattern": "～ても仕方がない",
+    "meaning": "~해도 소용없다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 56,
+        "image": "assets/source/n3_speedgrammer-p056.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 56,
+        "image": "assets/source/n3_speedgrammer-p056.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-055",
+    "level": "N3",
+    "pattern": "～てよかった",
+    "meaning": "~해서 다행이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 57,
+        "image": "assets/source/n3_speedgrammer-p057.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 57,
+        "image": "assets/source/n3_speedgrammer-p057.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-056",
+    "level": "N3",
+    "pattern": "～という",
+    "meaning": "~라고 하는",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 58,
+        "image": "assets/source/n3_speedgrammer-p058.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 58,
+        "image": "assets/source/n3_speedgrammer-p058.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～という"
+    ]
+  },
+  {
+    "id": "grammar-speed-057",
+    "level": "N3",
+    "pattern": "～というのは",
+    "meaning": "~이라는 것은, ~이란",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 60,
+        "image": "assets/source/n3_speedgrammer-p060.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 60,
+        "image": "assets/source/n3_speedgrammer-p060.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-058",
+    "level": "N3",
+    "pattern": "～と思う",
+    "meaning": "~라고 생각하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 61,
+        "image": "assets/source/n3_speedgrammer-p061.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 61,
+        "image": "assets/source/n3_speedgrammer-p061.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-059",
+    "level": "N3",
+    "pattern": "～ところだ/～ているところだ",
+    "meaning": "막 ~하려는 참이다, ~하는 중이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 62,
+        "image": "assets/source/n3_speedgrammer-p062.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 62,
+        "image": "assets/source/n3_speedgrammer-p062.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ところだ",
+      "～ているところだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-060",
+    "level": "N3",
+    "pattern": "～としたら/～とすれば/～とすると",
+    "meaning": "~라고 한다면",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 63,
+        "image": "assets/source/n3_speedgrammer-p063.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 63,
+        "image": "assets/source/n3_speedgrammer-p063.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-061",
+    "level": "N3",
+    "pattern": "～として",
+    "meaning": "~로서",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 64,
+        "image": "assets/source/n3_speedgrammer-p064.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 64,
+        "image": "assets/source/n3_speedgrammer-p064.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～として"
+    ]
+  },
+  {
+    "id": "grammar-speed-062",
+    "level": "N3",
+    "pattern": "～としても",
+    "meaning": "~라고 해도",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 65,
+        "image": "assets/source/n3_speedgrammer-p065.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 65,
+        "image": "assets/source/n3_speedgrammer-p065.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-063",
+    "level": "N3",
+    "pattern": "途中",
+    "meaning": "도중",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 66,
+        "image": "assets/source/n3_speedgrammer-p066.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 66,
+        "image": "assets/source/n3_speedgrammer-p066.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-064",
+    "level": "N3",
+    "pattern": "～な",
+    "meaning": "~하지 마라",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 67,
+        "image": "assets/source/n3_speedgrammer-p067.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 67,
+        "image": "assets/source/n3_speedgrammer-p067.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～な"
+    ]
+  },
+  {
+    "id": "grammar-speed-065",
+    "level": "N3",
+    "pattern": "命令形",
+    "meaning": "명령형",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 68,
+        "image": "assets/source/n3_speedgrammer-p068.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 68,
+        "image": "assets/source/n3_speedgrammer-p068.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-066",
+    "level": "N3",
+    "pattern": "～ないといけない/～なくてはいけない/～なければならない",
+    "meaning": "~해야 한다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 69,
+        "image": "assets/source/n3_speedgrammer-p069.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 69,
+        "image": "assets/source/n3_speedgrammer-p069.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～なければならない",
+      "～なくてはいけない",
+      "～ないといけない"
+    ]
+  },
+  {
+    "id": "grammar-speed-067",
+    "level": "N3",
+    "pattern": "～直す",
+    "meaning": "고쳐 ~하다, 다시 ~하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 70,
+        "image": "assets/source/n3_speedgrammer-p070.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 70,
+        "image": "assets/source/n3_speedgrammer-p070.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～直す"
+    ]
+  },
+  {
+    "id": "grammar-speed-068",
+    "level": "N3",
+    "pattern": "～ながら",
+    "meaning": "~하면서, ~이지만",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 71,
+        "image": "assets/source/n3_speedgrammer-p071.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 71,
+        "image": "assets/source/n3_speedgrammer-p071.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ながら"
+    ]
+  },
+  {
+    "id": "grammar-speed-069",
+    "level": "N3",
+    "pattern": "～なんか",
+    "meaning": "~같은 건, ~따위",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 72,
+        "image": "assets/source/n3_speedgrammer-p072.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 72,
+        "image": "assets/source/n3_speedgrammer-p072.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-070",
+    "level": "N3",
+    "pattern": "～にくい",
+    "meaning": "~하기 어렵다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 73,
+        "image": "assets/source/n3_speedgrammer-p073.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 73,
+        "image": "assets/source/n3_speedgrammer-p073.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～にくい"
+    ]
+  },
+  {
+    "id": "grammar-speed-071",
+    "level": "N3",
+    "pattern": "～に比べ(て)/～と比べ(て)",
+    "meaning": "~에 비해",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 74,
+        "image": "assets/source/n3_speedgrammer-p074.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 74,
+        "image": "assets/source/n3_speedgrammer-p074.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～に比べて"
+    ]
+  },
+  {
+    "id": "grammar-speed-072",
+    "level": "N3",
+    "pattern": "～にしたがって/～にしたがい",
+    "meaning": "~함에 따라",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 75,
+        "image": "assets/source/n3_speedgrammer-p075.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 75,
+        "image": "assets/source/n3_speedgrammer-p075.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～にしたがって"
+    ]
+  },
+  {
+    "id": "grammar-speed-073",
+    "level": "N3",
+    "pattern": "～にする",
+    "meaning": "~로 정하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 76,
+        "image": "assets/source/n3_speedgrammer-p076.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 76,
+        "image": "assets/source/n3_speedgrammer-p076.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～にする"
+    ]
+  },
+  {
+    "id": "grammar-speed-074",
+    "level": "N3",
+    "pattern": "～に対して",
+    "meaning": "~에 대해, ~에게, ~에 비해",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 77,
+        "image": "assets/source/n3_speedgrammer-p077.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 77,
+        "image": "assets/source/n3_speedgrammer-p077.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～に対して"
+    ]
+  },
+  {
+    "id": "grammar-speed-075",
+    "level": "N3",
+    "pattern": "～について",
+    "meaning": "~에 대해서, ~에 관해서",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 78,
+        "image": "assets/source/n3_speedgrammer-p078.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 78,
+        "image": "assets/source/n3_speedgrammer-p078.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～について"
+    ]
+  },
+  {
+    "id": "grammar-speed-076",
+    "level": "N3",
+    "pattern": "～にとって",
+    "meaning": "~에게 있어",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 79,
+        "image": "assets/source/n3_speedgrammer-p079.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 79,
+        "image": "assets/source/n3_speedgrammer-p079.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～にとって"
+    ]
+  },
+  {
+    "id": "grammar-speed-077",
+    "level": "N3",
+    "pattern": "～によって/～により",
+    "meaning": "~에 의해, ~에 따라",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 80,
+        "image": "assets/source/n3_speedgrammer-p080.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 80,
+        "image": "assets/source/n3_speedgrammer-p080.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～によって"
+    ]
+  },
+  {
+    "id": "grammar-speed-078",
+    "level": "N3",
+    "pattern": "～の",
+    "meaning": "~것",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 81,
+        "image": "assets/source/n3_speedgrammer-p081.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 81,
+        "image": "assets/source/n3_speedgrammer-p081.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-079",
+    "level": "N3",
+    "pattern": "～のだ/～んだ",
+    "meaning": "~인 것이다, ~이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 82,
+        "image": "assets/source/n3_speedgrammer-p082.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 82,
+        "image": "assets/source/n3_speedgrammer-p082.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-080",
+    "level": "N3",
+    "pattern": "～はじめる",
+    "meaning": "~하기 시작하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 83,
+        "image": "assets/source/n3_speedgrammer-p083.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 83,
+        "image": "assets/source/n3_speedgrammer-p083.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～始める"
+    ]
+  },
+  {
+    "id": "grammar-speed-081",
+    "level": "N3",
+    "pattern": "～はずがない",
+    "meaning": "~할 리가 없다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 84,
+        "image": "assets/source/n3_speedgrammer-p084.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 84,
+        "image": "assets/source/n3_speedgrammer-p084.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～はずがない"
+    ]
+  },
+  {
+    "id": "grammar-speed-082",
+    "level": "N3",
+    "pattern": "～はずだ",
+    "meaning": "~할 것이다, ~일 터이다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 85,
+        "image": "assets/source/n3_speedgrammer-p085.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 85,
+        "image": "assets/source/n3_speedgrammer-p085.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～はずだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-083",
+    "level": "N3",
+    "pattern": "～ば～ほど",
+    "meaning": "~하면 ~할수록",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 86,
+        "image": "assets/source/n3_speedgrammer-p086.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 86,
+        "image": "assets/source/n3_speedgrammer-p086.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ば～ほど"
+    ]
+  },
+  {
+    "id": "grammar-speed-084",
+    "level": "N3",
+    "pattern": "～方",
+    "meaning": "~쪽, ~편",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 87,
+        "image": "assets/source/n3_speedgrammer-p087.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 87,
+        "image": "assets/source/n3_speedgrammer-p087.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～方"
+    ]
+  },
+  {
+    "id": "grammar-speed-085",
+    "level": "N3",
+    "pattern": "～ほうがいい",
+    "meaning": "~하는 편이 좋다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 89,
+        "image": "assets/source/n3_speedgrammer-p089.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 89,
+        "image": "assets/source/n3_speedgrammer-p089.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～たほうがいい"
+    ]
+  },
+  {
+    "id": "grammar-speed-086",
+    "level": "N3",
+    "pattern": "ほか/別",
+    "meaning": "~외, 밖, 다름, 별도",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 90,
+        "image": "assets/source/n3_speedgrammer-p090.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 90,
+        "image": "assets/source/n3_speedgrammer-p090.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-087",
+    "level": "N3",
+    "pattern": "～ほど～ない",
+    "meaning": "~만큼 ~하지 않다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 91,
+        "image": "assets/source/n3_speedgrammer-p091.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 91,
+        "image": "assets/source/n3_speedgrammer-p091.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ほど～ない"
+    ]
+  },
+  {
+    "id": "grammar-speed-088",
+    "level": "N3",
+    "pattern": "～みたいだ",
+    "meaning": "~인 것 같다, ~와 같다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 92,
+        "image": "assets/source/n3_speedgrammer-p092.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 92,
+        "image": "assets/source/n3_speedgrammer-p092.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～みたいだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-089",
+    "level": "N3",
+    "pattern": "～やすい",
+    "meaning": "~하기 쉽다, ~하기 편하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 93,
+        "image": "assets/source/n3_speedgrammer-p093.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 93,
+        "image": "assets/source/n3_speedgrammer-p093.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～やすい"
+    ]
+  },
+  {
+    "id": "grammar-speed-090",
+    "level": "N3",
+    "pattern": "～ようだ",
+    "meaning": "~인 것 같다, ~와 같다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 94,
+        "image": "assets/source/n3_speedgrammer-p094.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 94,
+        "image": "assets/source/n3_speedgrammer-p094.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ようだ"
+    ]
+  },
+  {
+    "id": "grammar-speed-091",
+    "level": "N3",
+    "pattern": "～ような/～ように",
+    "meaning": "~와 같은, ~처럼",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 95,
+        "image": "assets/source/n3_speedgrammer-p095.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 95,
+        "image": "assets/source/n3_speedgrammer-p095.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ように"
+    ]
+  },
+  {
+    "id": "grammar-speed-092",
+    "level": "N3",
+    "pattern": "～ようなら",
+    "meaning": "~할 것 같으면",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 96,
+        "image": "assets/source/n3_speedgrammer-p096.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 96,
+        "image": "assets/source/n3_speedgrammer-p096.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-093",
+    "level": "N3",
+    "pattern": "～ように/～ないように",
+    "meaning": "~하도록, ~하지 않도록",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 97,
+        "image": "assets/source/n3_speedgrammer-p097.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 97,
+        "image": "assets/source/n3_speedgrammer-p097.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-094",
+    "level": "N3",
+    "pattern": "～ようにする/～ないようにする",
+    "meaning": "~하도록 하다, ~하지 않도록 하다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 98,
+        "image": "assets/source/n3_speedgrammer-p098.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 98,
+        "image": "assets/source/n3_speedgrammer-p098.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ようにする"
+    ]
+  },
+  {
+    "id": "grammar-speed-095",
+    "level": "N3",
+    "pattern": "～ようになる",
+    "meaning": "~하게 되다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 99,
+        "image": "assets/source/n3_speedgrammer-p099.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 99,
+        "image": "assets/source/n3_speedgrammer-p099.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-096",
+    "level": "N3",
+    "pattern": "～より(も)",
+    "meaning": "~보다(도)",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 100,
+        "image": "assets/source/n3_speedgrammer-p100.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 100,
+        "image": "assets/source/n3_speedgrammer-p100.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-097",
+    "level": "N3",
+    "pattern": "～より～ほうが",
+    "meaning": "~보다 ~쪽이",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 101,
+        "image": "assets/source/n3_speedgrammer-p101.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 101,
+        "image": "assets/source/n3_speedgrammer-p101.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-098",
+    "level": "N3",
+    "pattern": "～らしい",
+    "meaning": "~답다, ~인 것 같다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 102,
+        "image": "assets/source/n3_speedgrammer-p102.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 102,
+        "image": "assets/source/n3_speedgrammer-p102.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～らしい"
+    ]
+  },
+  {
+    "id": "grammar-speed-099",
+    "level": "N3",
+    "pattern": "～を中心に",
+    "meaning": "~을 중심으로",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 103,
+        "image": "assets/source/n3_speedgrammer-p103.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 103,
+        "image": "assets/source/n3_speedgrammer-p103.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-100",
+    "level": "N3",
+    "pattern": "～(さ)せる",
+    "meaning": "~하게 하다, ~시키다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 104,
+        "image": "assets/source/n3_speedgrammer-p104.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 104,
+        "image": "assets/source/n3_speedgrammer-p104.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-101",
+    "level": "N3",
+    "pattern": "～(さ)せてください",
+    "meaning": "~하게 해 주세요",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 105,
+        "image": "assets/source/n3_speedgrammer-p105.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 105,
+        "image": "assets/source/n3_speedgrammer-p105.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～させてください"
+    ]
+  },
+  {
+    "id": "grammar-speed-102",
+    "level": "N3",
+    "pattern": "～(ら)れる",
+    "meaning": "~함을 당하다, ~되다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 106,
+        "image": "assets/source/n3_speedgrammer-p106.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 106,
+        "image": "assets/source/n3_speedgrammer-p106.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-103",
+    "level": "N3",
+    "pattern": "～(さ)せられる",
+    "meaning": "사역수동",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 107,
+        "image": "assets/source/n3_speedgrammer-p107.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 107,
+        "image": "assets/source/n3_speedgrammer-p107.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-speed-104",
+    "level": "N3",
+    "pattern": "～たら",
+    "meaning": "~하면, ~하니까, ~하더니",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 108,
+        "image": "assets/source/n3_speedgrammer-p108.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 109,
+        "image": "assets/source/n3_speedgrammer-p109.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 108,
+        "image": "assets/source/n3_speedgrammer-p108.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 109,
+        "image": "assets/source/n3_speedgrammer-p109.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～たら"
+    ]
+  },
+  {
+    "id": "grammar-speed-105",
+    "level": "N3",
+    "pattern": "～と",
+    "meaning": "~하면, ~하니까",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 110,
+        "image": "assets/source/n3_speedgrammer-p110.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 110,
+        "image": "assets/source/n3_speedgrammer-p110.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～と"
+    ]
+  },
+  {
+    "id": "grammar-speed-106",
+    "level": "N3",
+    "pattern": "～なら",
+    "meaning": "~하면, ~이라면",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 111,
+        "image": "assets/source/n3_speedgrammer-p111.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 111,
+        "image": "assets/source/n3_speedgrammer-p111.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～なら"
+    ]
+  },
+  {
+    "id": "grammar-speed-107",
+    "level": "N3",
+    "pattern": "～ば",
+    "meaning": "~하면, ~하여 보니",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 112,
+        "image": "assets/source/n3_speedgrammer-p112.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 112,
+        "image": "assets/source/n3_speedgrammer-p112.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～ば"
+    ]
+  },
+  {
+    "id": "grammar-speed-108",
+    "level": "N3",
+    "pattern": "～てやる/～てあげる",
+    "meaning": "~해 주다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 113,
+        "image": "assets/source/n3_speedgrammer-p113.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 113,
+        "image": "assets/source/n3_speedgrammer-p113.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てあげる",
+      "～てやる"
+    ]
+  },
+  {
+    "id": "grammar-speed-109",
+    "level": "N3",
+    "pattern": "～てくれる",
+    "meaning": "~해 주다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 114,
+        "image": "assets/source/n3_speedgrammer-p114.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 114,
+        "image": "assets/source/n3_speedgrammer-p114.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てくれる"
+    ]
+  },
+  {
+    "id": "grammar-speed-110",
+    "level": "N3",
+    "pattern": "～てもらう",
+    "meaning": "~에게 ~해 받다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 115,
+        "image": "assets/source/n3_speedgrammer-p115.jpg",
+        "kind": "文法・例文"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 115,
+        "image": "assets/source/n3_speedgrammer-p115.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시",
+    "searchTerms": [
+      "～てもらう"
+    ]
+  },
+  {
+    "id": "grammar-speed-111",
+    "level": "N3",
+    "pattern": "～(さ)せてやる/～(さ)せてあげる",
+    "meaning": "~하게 해 주다",
+    "sources": [
+      {
+        "file": "n3_speedgrammer.pdf",
+        "pdfPage": 116,
+        "image": "assets/source/n3_speedgrammer-p116.jpg",
+        "kind": "文法・例文"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_speedgrammer.pdf",
+        "pdfPage": 116,
+        "image": "assets/source/n3_speedgrammer-p116.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "문형 제목 확인·예문 원본 표시"
+  },
+  {
+    "id": "grammar-native-002",
+    "level": "N3",
+    "pattern": "～続ける",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～続ける"
+    ]
+  },
+  {
+    "id": "grammar-native-004",
+    "level": "N3",
+    "pattern": "～出す",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～出す"
+    ]
+  },
+  {
+    "id": "grammar-native-006",
+    "level": "N3",
+    "pattern": "～たがる",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～たがる"
+    ]
+  },
+  {
+    "id": "grammar-native-007",
+    "level": "N3",
+    "pattern": "～きる/～きれる/～きれない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～きる/～きれる/～きれない"
+    ]
+  },
+  {
+    "id": "grammar-native-010",
+    "level": "N3",
+    "pattern": "～たい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～たい"
+    ]
+  },
+  {
+    "id": "grammar-native-013",
+    "level": "N3",
+    "pattern": "ます形の名詞化",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 1,
+        "image": "assets/source/n3_grammar-p001.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "ます形の名詞化"
+    ]
+  },
+  {
+    "id": "grammar-native-021",
+    "level": "N3",
+    "pattern": "～ていく",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ていく"
+    ]
+  },
+  {
+    "id": "grammar-native-022",
+    "level": "N3",
+    "pattern": "～てもらいたい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てもらいたい"
+    ]
+  },
+  {
+    "id": "grammar-native-025",
+    "level": "N3",
+    "pattern": "～てはいけない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てはいけない"
+    ]
+  },
+  {
+    "id": "grammar-native-026",
+    "level": "N3",
+    "pattern": "～てはならない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てはならない"
+    ]
+  },
+  {
+    "id": "grammar-native-030",
+    "level": "N3",
+    "pattern": "～なくて",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～なくて"
+    ]
+  },
+  {
+    "id": "grammar-native-031",
+    "level": "N3",
+    "pattern": "～ないでください",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      },
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      },
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ないでください",
+      "～ないでください"
+    ]
+  },
+  {
+    "id": "grammar-native-033",
+    "level": "N3",
+    "pattern": "～ないほうがいい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 2,
+        "image": "assets/source/n3_grammar-p002.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ないほうがいい"
+    ]
+  },
+  {
+    "id": "grammar-native-036",
+    "level": "N3",
+    "pattern": "～なくてはならない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～なくてはならない"
+    ]
+  },
+  {
+    "id": "grammar-native-038",
+    "level": "N3",
+    "pattern": "～なくてもいい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～なくてもいい"
+    ]
+  },
+  {
+    "id": "grammar-native-039",
+    "level": "N3",
+    "pattern": "～なくてもかまわない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～なくてもかまわない"
+    ]
+  },
+  {
+    "id": "grammar-native-040",
+    "level": "N3",
+    "pattern": "～ないではいられない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ないではいられない"
+    ]
+  },
+  {
+    "id": "grammar-native-041",
+    "level": "N3",
+    "pattern": "あげる",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "あげる"
+    ]
+  },
+  {
+    "id": "grammar-native-042",
+    "level": "N3",
+    "pattern": "くれる",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "くれる"
+    ]
+  },
+  {
+    "id": "grammar-native-043",
+    "level": "N3",
+    "pattern": "もらう",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 3,
+        "image": "assets/source/n3_grammar-p003.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "もらう"
+    ]
+  },
+  {
+    "id": "grammar-native-048",
+    "level": "N3",
+    "pattern": "～てさしあげる",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てさしあげる"
+    ]
+  },
+  {
+    "id": "grammar-native-049",
+    "level": "N3",
+    "pattern": "～てくださる",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てくださる"
+    ]
+  },
+  {
+    "id": "grammar-native-050",
+    "level": "N3",
+    "pattern": "～ていただく",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ていただく"
+    ]
+  },
+  {
+    "id": "grammar-native-051",
+    "level": "N3",
+    "pattern": "～てください",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てください"
+    ]
+  },
+  {
+    "id": "grammar-native-053",
+    "level": "N3",
+    "pattern": "～てくれますか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てくれますか"
+    ]
+  },
+  {
+    "id": "grammar-native-054",
+    "level": "N3",
+    "pattern": "～てくださいますか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てくださいますか"
+    ]
+  },
+  {
+    "id": "grammar-native-055",
+    "level": "N3",
+    "pattern": "～てもらえませんか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てもらえませんか"
+    ]
+  },
+  {
+    "id": "grammar-native-056",
+    "level": "N3",
+    "pattern": "～ていただけませんか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ていただけませんか"
+    ]
+  },
+  {
+    "id": "grammar-native-057",
+    "level": "N3",
+    "pattern": "～う/～よう",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～う/～よう"
+    ]
+  },
+  {
+    "id": "grammar-native-058",
+    "level": "N3",
+    "pattern": "～う/～ようと思う",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～う/～ようと思う"
+    ]
+  },
+  {
+    "id": "grammar-native-059",
+    "level": "N3",
+    "pattern": "～う/～ようとする",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 4,
+        "image": "assets/source/n3_grammar-p004.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～う/～ようとする"
+    ]
+  },
+  {
+    "id": "grammar-native-064",
+    "level": "N3",
+    "pattern": "～なさい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 5,
+        "image": "assets/source/n3_grammar-p005.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～なさい"
+    ]
+  },
+  {
+    "id": "grammar-native-073",
+    "level": "N3",
+    "pattern": "～だろう/～でしょう",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 6,
+        "image": "assets/source/n3_grammar-p006.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～だろう/～でしょう"
+    ]
+  },
+  {
+    "id": "grammar-native-080",
+    "level": "N3",
+    "pattern": "～に代わって",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～に代わって"
+    ]
+  },
+  {
+    "id": "grammar-native-082",
+    "level": "N3",
+    "pattern": "～に加えて",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～に加えて"
+    ]
+  },
+  {
+    "id": "grammar-native-085",
+    "level": "N3",
+    "pattern": "～に関して",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 7,
+        "image": "assets/source/n3_grammar-p007.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～に関して"
+    ]
+  },
+  {
+    "id": "grammar-native-088",
+    "level": "N3",
+    "pattern": "～によると・～によれば",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～によると・～によれば"
+    ]
+  },
+  {
+    "id": "grammar-native-089",
+    "level": "N3",
+    "pattern": "～から～にかけて",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～から～にかけて"
+    ]
+  },
+  {
+    "id": "grammar-native-090",
+    "level": "N3",
+    "pattern": "～にわたって",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～にわたって"
+    ]
+  },
+  {
+    "id": "grammar-native-091",
+    "level": "N3",
+    "pattern": "～に違いない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～に違いない"
+    ]
+  },
+  {
+    "id": "grammar-native-093",
+    "level": "N3",
+    "pattern": "～を込めて",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～を込めて"
+    ]
+  },
+  {
+    "id": "grammar-native-094",
+    "level": "N3",
+    "pattern": "～を通じて・～を通して",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～を通じて・～を通して"
+    ]
+  },
+  {
+    "id": "grammar-native-095",
+    "level": "N3",
+    "pattern": "～をめぐって",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～をめぐって"
+    ]
+  },
+  {
+    "id": "grammar-native-098",
+    "level": "N3",
+    "pattern": "～ことがある",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ことがある"
+    ]
+  },
+  {
+    "id": "grammar-native-101",
+    "level": "N3",
+    "pattern": "～ことにしている",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ことにしている"
+    ]
+  },
+  {
+    "id": "grammar-native-103",
+    "level": "N3",
+    "pattern": "～ということだ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 8,
+        "image": "assets/source/n3_grammar-p008.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ということだ"
+    ]
+  },
+  {
+    "id": "grammar-native-104",
+    "level": "N3",
+    "pattern": "ところ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "ところ"
+    ]
+  },
+  {
+    "id": "grammar-native-108",
+    "level": "N3",
+    "pattern": "わけ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "わけ"
+    ]
+  },
+  {
+    "id": "grammar-native-109",
+    "level": "N3",
+    "pattern": "～わけがない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～わけがない"
+    ]
+  },
+  {
+    "id": "grammar-native-110",
+    "level": "N3",
+    "pattern": "～わけにはいかない",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～わけにはいかない"
+    ]
+  },
+  {
+    "id": "grammar-native-111",
+    "level": "N3",
+    "pattern": "もの",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "もの"
+    ]
+  },
+  {
+    "id": "grammar-native-112",
+    "level": "N3",
+    "pattern": "～ものだ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ものだ"
+    ]
+  },
+  {
+    "id": "grammar-native-113",
+    "level": "N3",
+    "pattern": "～たものだ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～たものだ"
+    ]
+  },
+  {
+    "id": "grammar-native-114",
+    "level": "N3",
+    "pattern": "～間",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～間"
+    ]
+  },
+  {
+    "id": "grammar-native-117",
+    "level": "N3",
+    "pattern": "～かわり(に)",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～かわり(に)"
+    ]
+  },
+  {
+    "id": "grammar-native-118",
+    "level": "N3",
+    "pattern": "～とおり(に)",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～とおり(に)"
+    ]
+  },
+  {
+    "id": "grammar-native-119",
+    "level": "N3",
+    "pattern": "～最中(に)",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 9,
+        "image": "assets/source/n3_grammar-p009.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～最中(に)"
+    ]
+  },
+  {
+    "id": "grammar-native-123",
+    "level": "N3",
+    "pattern": "～くせに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～くせに"
+    ]
+  },
+  {
+    "id": "grammar-native-124",
+    "level": "N3",
+    "pattern": "～ついでに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ついでに"
+    ]
+  },
+  {
+    "id": "grammar-native-125",
+    "level": "N3",
+    "pattern": "～上に",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～上に"
+    ]
+  },
+  {
+    "id": "grammar-native-126",
+    "level": "N3",
+    "pattern": "～おそれがある",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～おそれがある"
+    ]
+  },
+  {
+    "id": "grammar-native-129",
+    "level": "N3",
+    "pattern": "～一方だ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～一方だ"
+    ]
+  },
+  {
+    "id": "grammar-native-130",
+    "level": "N3",
+    "pattern": "～がち",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～がち"
+    ]
+  },
+  {
+    "id": "grammar-native-131",
+    "level": "N3",
+    "pattern": "～がる",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～がる"
+    ]
+  },
+  {
+    "id": "grammar-native-132",
+    "level": "N3",
+    "pattern": "～ごとに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ごとに"
+    ]
+  },
+  {
+    "id": "grammar-native-133",
+    "level": "N3",
+    "pattern": "～さ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～さ"
+    ]
+  },
+  {
+    "id": "grammar-native-134",
+    "level": "N3",
+    "pattern": "～中",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～中"
+    ]
+  },
+  {
+    "id": "grammar-native-135",
+    "level": "N3",
+    "pattern": "～だらけ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～だらけ"
+    ]
+  },
+  {
+    "id": "grammar-native-137",
+    "level": "N3",
+    "pattern": "～というと・～といえば",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～というと・～といえば"
+    ]
+  },
+  {
+    "id": "grammar-native-138",
+    "level": "N3",
+    "pattern": "～とすれば・～としたら",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～とすれば・～としたら"
+    ]
+  },
+  {
+    "id": "grammar-native-140",
+    "level": "N3",
+    "pattern": "～にかぎり",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～にかぎり"
+    ]
+  },
+  {
+    "id": "grammar-native-142",
+    "level": "N3",
+    "pattern": "～はもちろん",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 10,
+        "image": "assets/source/n3_grammar-p010.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～はもちろん"
+    ]
+  },
+  {
+    "id": "grammar-native-143",
+    "level": "N3",
+    "pattern": "～たとたん(に)",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～たとたん(に)"
+    ]
+  },
+  {
+    "id": "grammar-native-144",
+    "level": "N3",
+    "pattern": "～まい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～まい"
+    ]
+  },
+  {
+    "id": "grammar-native-145",
+    "level": "N3",
+    "pattern": "～で",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～で"
+    ]
+  },
+  {
+    "id": "grammar-native-146",
+    "level": "N3",
+    "pattern": "～に",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～に"
+    ]
+  },
+  {
+    "id": "grammar-native-147",
+    "level": "N3",
+    "pattern": "～から",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～から"
+    ]
+  },
+  {
+    "id": "grammar-native-149",
+    "level": "N3",
+    "pattern": "～かどうか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～かどうか"
+    ]
+  },
+  {
+    "id": "grammar-native-150",
+    "level": "N3",
+    "pattern": "～ので",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ので"
+    ]
+  },
+  {
+    "id": "grammar-native-151",
+    "level": "N3",
+    "pattern": "～のに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 11,
+        "image": "assets/source/n3_grammar-p011.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～のに"
+    ]
+  },
+  {
+    "id": "grammar-native-152",
+    "level": "N3",
+    "pattern": "～でも",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～でも"
+    ]
+  },
+  {
+    "id": "grammar-native-153",
+    "level": "N3",
+    "pattern": "～まで",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～まで"
+    ]
+  },
+  {
+    "id": "grammar-native-154",
+    "level": "N3",
+    "pattern": "～までに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～までに"
+    ]
+  },
+  {
+    "id": "grammar-native-155",
+    "level": "N3",
+    "pattern": "～くらい・～ぐらい",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～くらい・～ぐらい"
+    ]
+  },
+  {
+    "id": "grammar-native-156",
+    "level": "N3",
+    "pattern": "～とか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～とか"
+    ]
+  },
+  {
+    "id": "grammar-native-157",
+    "level": "N3",
+    "pattern": "～こそ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～こそ"
+    ]
+  },
+  {
+    "id": "grammar-native-158",
+    "level": "N3",
+    "pattern": "～ずつ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ずつ"
+    ]
+  },
+  {
+    "id": "grammar-native-160",
+    "level": "N3",
+    "pattern": "～ほど",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ほど"
+    ]
+  },
+  {
+    "id": "grammar-native-163",
+    "level": "N3",
+    "pattern": "～だけ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～だけ"
+    ]
+  },
+  {
+    "id": "grammar-native-165",
+    "level": "N3",
+    "pattern": "～しか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～しか"
+    ]
+  },
+  {
+    "id": "grammar-native-166",
+    "level": "N3",
+    "pattern": "～など",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～など"
+    ]
+  },
+  {
+    "id": "grammar-native-167",
+    "level": "N3",
+    "pattern": "～ばかり",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ばかり"
+    ]
+  },
+  {
+    "id": "grammar-native-168",
+    "level": "N3",
+    "pattern": "～ばかりだ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 12,
+        "image": "assets/source/n3_grammar-p012.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ばかりだ"
+    ]
+  },
+  {
+    "id": "grammar-native-169",
+    "level": "N3",
+    "pattern": "～てばかり",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～てばかり"
+    ]
+  },
+  {
+    "id": "grammar-native-170",
+    "level": "N3",
+    "pattern": "～ばかりでなく",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～ばかりでなく"
+    ]
+  },
+  {
+    "id": "grammar-native-171",
+    "level": "N3",
+    "pattern": "～さえ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～さえ"
+    ]
+  },
+  {
+    "id": "grammar-native-172",
+    "level": "N3",
+    "pattern": "～さえ～ば",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "～さえ～ば"
+    ]
+  },
+  {
+    "id": "grammar-native-174",
+    "level": "N3",
+    "pattern": "もし",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "もし"
+    ]
+  },
+  {
+    "id": "grammar-native-175",
+    "level": "N3",
+    "pattern": "どんなに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "どんなに"
+    ]
+  },
+  {
+    "id": "grammar-native-176",
+    "level": "N3",
+    "pattern": "いくら",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "いくら"
+    ]
+  },
+  {
+    "id": "grammar-native-177",
+    "level": "N3",
+    "pattern": "たとえ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "たとえ"
+    ]
+  },
+  {
+    "id": "grammar-native-178",
+    "level": "N3",
+    "pattern": "いまにも",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "いまにも"
+    ]
+  },
+  {
+    "id": "grammar-native-179",
+    "level": "N3",
+    "pattern": "たぶん",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "たぶん"
+    ]
+  },
+  {
+    "id": "grammar-native-180",
+    "level": "N3",
+    "pattern": "まるで",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "まるで"
+    ]
+  },
+  {
+    "id": "grammar-native-181",
+    "level": "N3",
+    "pattern": "もしかすると・もしかしたら",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "もしかすると・もしかしたら"
+    ]
+  },
+  {
+    "id": "grammar-native-182",
+    "level": "N3",
+    "pattern": "きっと",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "きっと"
+    ]
+  },
+  {
+    "id": "grammar-native-183",
+    "level": "N3",
+    "pattern": "ぜひ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 13,
+        "image": "assets/source/n3_grammar-p013.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "ぜひ"
+    ]
+  },
+  {
+    "id": "grammar-native-184",
+    "level": "N3",
+    "pattern": "あまり",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "あまり"
+    ]
+  },
+  {
+    "id": "grammar-native-185",
+    "level": "N3",
+    "pattern": "まったく",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "まったく"
+    ]
+  },
+  {
+    "id": "grammar-native-186",
+    "level": "N3",
+    "pattern": "ほとんど",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "ほとんど"
+    ]
+  },
+  {
+    "id": "grammar-native-187",
+    "level": "N3",
+    "pattern": "なかなか",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "なかなか"
+    ]
+  },
+  {
+    "id": "grammar-native-188",
+    "level": "N3",
+    "pattern": "決して",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "決して"
+    ]
+  },
+  {
+    "id": "grammar-native-189",
+    "level": "N3",
+    "pattern": "めったに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "めったに"
+    ]
+  },
+  {
+    "id": "grammar-native-190",
+    "level": "N3",
+    "pattern": "必ずしも",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "必ずしも"
+    ]
+  },
+  {
+    "id": "grammar-native-191",
+    "level": "N3",
+    "pattern": "だから",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "だから"
+    ]
+  },
+  {
+    "id": "grammar-native-192",
+    "level": "N3",
+    "pattern": "したがって",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "したがって"
+    ]
+  },
+  {
+    "id": "grammar-native-193",
+    "level": "N3",
+    "pattern": "それで",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "それで"
+    ]
+  },
+  {
+    "id": "grammar-native-194",
+    "level": "N3",
+    "pattern": "すると",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "すると"
+    ]
+  },
+  {
+    "id": "grammar-native-195",
+    "level": "N3",
+    "pattern": "しかし",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "しかし"
+    ]
+  },
+  {
+    "id": "grammar-native-196",
+    "level": "N3",
+    "pattern": "けれども",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "けれども"
+    ]
+  },
+  {
+    "id": "grammar-native-197",
+    "level": "N3",
+    "pattern": "だが",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "だが"
+    ]
+  },
+  {
+    "id": "grammar-native-198",
+    "level": "N3",
+    "pattern": "ところが",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "ところが"
+    ]
+  },
+  {
+    "id": "grammar-native-199",
+    "level": "N3",
+    "pattern": "それなのに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 14,
+        "image": "assets/source/n3_grammar-p014.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "それなのに"
+    ]
+  },
+  {
+    "id": "grammar-native-200",
+    "level": "N3",
+    "pattern": "それでも・でも",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "それでも・でも"
+    ]
+  },
+  {
+    "id": "grammar-native-201",
+    "level": "N3",
+    "pattern": "それに",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "それに"
+    ]
+  },
+  {
+    "id": "grammar-native-202",
+    "level": "N3",
+    "pattern": "そのうえ",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "そのうえ"
+    ]
+  },
+  {
+    "id": "grammar-native-203",
+    "level": "N3",
+    "pattern": "なぜなら",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "なぜなら"
+    ]
+  },
+  {
+    "id": "grammar-native-204",
+    "level": "N3",
+    "pattern": "ところで",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "ところで"
+    ]
+  },
+  {
+    "id": "grammar-native-205",
+    "level": "N3",
+    "pattern": "それでは・では",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "それでは・では"
+    ]
+  },
+  {
+    "id": "grammar-native-206",
+    "level": "N3",
+    "pattern": "または",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "または"
+    ]
+  },
+  {
+    "id": "grammar-native-207",
+    "level": "N3",
+    "pattern": "それとも",
+    "meaning": "",
+    "sources": [
+      {
+        "file": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "kind": "필수 문법·예문"
+      }
+    ],
+    "examples": [
+      {
+        "format": "source-page",
+        "sourceFile": "n3_grammar.pdf",
+        "pdfPage": 15,
+        "image": "assets/source/n3_grammar-p015.jpg",
+        "text": null,
+        "translation": null
+      }
+    ],
+    "reviewStatus": "필수 문법 원본 표시",
+    "searchTerms": [
+      "それとも"
+    ]
+  }
+]

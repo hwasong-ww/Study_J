@@ -1,0 +1,16 @@
+{
+  "wordsExtracted": 1246,
+  "wordsMerged": 785,
+  "kanji": 139,
+  "kanjiTextTranscribed": 13,
+  "grammarEntries": 242,
+  "readingPassages": 16,
+  "readingQuestions": 32,
+  "note": "한자 음훈/예제, 문법/예문, 독해는 원본 이미지로 전체 표시. 단어 텍스트는 교정 후 추가 검토 대상 포함.",
+  "totalWordsInApp": 789,
+  "wordSourceAuditComplete": 25,
+  "kanjiFormat": "음훈 정보와 예제 분리 원본 이미지. 첫 13자에 한해 텍스트 병기.",
+  "grammarFormat": "문형 인덱스와 출처별 문법·예문 원본 이미지",
+  "readingFormat": "독해 지문·보기 원본 이미지와 대조한 정답 키",
+  "fullTextTranscriptionComplete": false
+}

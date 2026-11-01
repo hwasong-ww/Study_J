@@ -1,0 +1,16 @@
+main table { width: 100%; border-collapse: collapse; margin-block: 1rem; }
+main th, main td { padding: .65rem; text-align: left; border-bottom: 1px solid #ddd; overflow-wrap: anywhere; }
+main caption { text-align: left; font-weight: bold; margin-bottom: .5rem; }
+main dl { display: grid; grid-template-columns: 4rem 1fr; gap: .5rem; }
+main dd { margin: 0; overflow-wrap: anywhere; }
+main h3[lang="ja"] { font-size: 3rem; margin-block: 1rem; }
+main .card-navigation { display: flex; flex-wrap: wrap; gap: .5rem; }
+.source-image { display: block; max-width: 100%; height: auto; margin-block: 1rem; border: 1px solid #ddd; }
+.learning-list { display: grid; gap: .6rem; margin-block: 1rem; }
+.learning-list button { text-align: left; }
+main input, main select { max-width: 100%; padding: .65rem; font: inherit; border: 1px solid #bdc9bf; border-radius: 6px; }
+main form label { display: grid; gap: .25rem; margin-block: 1rem; }
+main details { margin-block: 1rem; }
+main summary { cursor: pointer; }
+main button { margin-block: .2rem; }
+@media(max-width:600px) { main h3[lang="ja"] { font-size: 2.3rem; } main { overflow-wrap:anywhere; } }
