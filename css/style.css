@@ -1,0 +1,86 @@
+/* 모든 요소의 크기에 안쪽 여백과 테두리를 포함 */
+* {
+    box-sizing: border-box;
+}
+
+/* 전체 화면 */
+body {
+    margin: 0;
+    font-family: "맑은 고딕", sans-serif;
+    background-color: #f7f7f0;
+    color: #243d35;
+    line-height: 1.6;
+}
+
+/* 상단 제목 영역 */
+header {
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dce2d7;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #65746a;
+}
+
+/* 본문 영역 */
+main {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dce2d7;
+    border-radius: 16px;
+}
+
+main h2 {
+    margin-top: 0;
+}
+
+/* 학습 시작 버튼 */
+button {
+    padding: 12px 24px;
+    background-color: #37624e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #284b3b;
+}
+
+button:focus-visible {
+    outline: 3px solid #8daf78;
+    outline-offset: 3px;
+}
+
+/* 화면 폭이 좁을 때 */
+@media (max-width: 600px) {
+    main {
+        margin: 30px 16px;
+        padding: 24px;
+    }
+}
+
+/* 이전·다음 버튼 배치 */
+.card-navigation {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* 사용할 수 없는 버튼 */
+button:disabled {
+    background-color: #dce2d7;
+    color: #65746a;
+    cursor: not-allowed;
+}
