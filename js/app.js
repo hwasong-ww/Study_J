@@ -23,6 +23,14 @@ function shuffleArray(items) {
 }
 
 // 저장된 학습 상태 불러오기
+const studyStatus = readStudyJJSON("studyJ-status", {});
+
+// 같은 단어로 합쳐진 기존 ID의 기록을 보존합니다.
+for (const word of words) {
+    for (const alias of word.aliasIds || []) {
+        if (studyStatus[word.id] === undefined && studyStatus[alias] !== undefined) studyStatus[word.id] = studyStatus[alias];
+    }
+}
 
 // 기존 위치 번호로 저장된 기록을 단어 ID로 옮기기
 words.forEach(function (word, index) {
@@ -51,6 +59,8 @@ const homeHTML = main.innerHTML;
 
 // 3. 현재 위치의 단어를 화면에 표시
 function showWord() {
+    main.classList.remove("is-home");
+    Learning.setNavigation("words");
     const currentWord = studyWords[currentIndex];
     const currentStatus = studyStatus[currentWord.id] || "미학습";
 
@@ -61,12 +71,19 @@ function showWord() {
         </button>
 
         <h2>단어 학습</h2>
+        <p>학습 상태: ${escapeHTML(currentStatus)}</p>
         <p>
+            ${escapeHTML(currentWord.level)} ·
             ${currentIndex + 1} / ${studyWords.length}
         </p>
 
+        <h3 lang="ja">${escapeHTML(currentWord.word)}</h3>
 
         <div id="word-answer" hidden>
+            <p lang="ja">${escapeHTML(currentWord.reading)}</p>
+            <p>뜻: ${escapeHTML(currentWord.meaning)}</p>
+            ${currentWord.example ? `<p lang="ja">${escapeHTML(currentWord.example)}</p>` : ""}
+            ${currentWord.translation ? `<p>${escapeHTML(currentWord.translation)}</p>` : ""}
 
             <div class="card-navigation">
                 <button type="button" id="review-button">
@@ -144,10 +161,13 @@ function showWord() {
         showHome();
     });
 
+    Learning.attachWordTools(currentWord, showWord);
 } // showWord 함수 끝
 
 // 4. 홈 화면 표시와 시작 버튼 연결
 function showHome() {
+    main.classList.add("is-home");
+    Learning.setNavigation("home");
     main.innerHTML = homeHTML;
 
     // 학습 상태별 단어 수 계산
@@ -159,7 +179,18 @@ function showHome() {
         return studyStatus[word.id] === "다시 공부";
     }).length;
 
+    // 홈의 실제 학습 기록을 요약합니다.
+    document.querySelector("#study-summary").innerHTML = `
+        <section class="summary-section" aria-label="나의 학습 현황">
+            <div class="section-heading"><div><p class="eyebrow">MY PROGRESS</p><h2>조금씩 쌓이는 나의 기록</h2></div><span>학습 상태는 이 브라우저에 저장돼요.</span></div>
+            <dl class="stats-grid">
+                <div><dt>전체 단어</dt><dd id="stat-all-words">${words.length}<small>개</small></dd><span>차근차근 채워갈 단어</span></div>
+                <div><dt>알고 있는 단어</dt><dd id="stat-known">${knownCount}<small>개</small></dd><span>알아요로 기록한 단어</span></div>
+                <div><dt>다시 공부할 단어</dt><dd id="stat-review">${reviewCount}<small>개</small></dd><span>한 번 더 만나볼 단어</span></div>
+                <div><dt>등록된 한자</dt><dd>${kanjiData.length}<small>자</small></dd><span>훈독·음독과 함께 익히기</span></div>
+            </dl>
         </section>
+    `;
 
     // 홈 화면을 다시 만들었으므로 버튼도 다시 찾기
     const startButton = document.querySelector("#start-button");
@@ -236,11 +267,14 @@ function showHome() {
 
        showQuiz();
    });
+    Learning.attachHome(showHome);
 } // showHome 끝
 
 // 단어 뜻 퀴즈 한 문제 표시
 // 현재 퀴즈 문제 표시
 function showQuiz() {
+    main.classList.remove("is-home");
+    Learning.setNavigation("words");
     const questionWord = quizWords[quizIndex];
 
     // 중복 없는 오답 보기 만들기
@@ -270,6 +304,7 @@ function showQuiz() {
         <p>${quizIndex + 1} / ${quizWords.length} 문제</p>
         <p>알맞은 뜻을 선택하세요.</p>
 
+        <h3 lang="ja">${escapeHTML(questionWord.word)}</h3>
 
         <div id="quiz-options" class="card-navigation"></div>
         <p id="quiz-result" role="status"></p>
@@ -348,6 +383,9 @@ function showQuiz() {
             document.querySelector("#quiz-translation").textContent =
                 questionWord.translation;
 
+            document.querySelector("#quiz-example").hidden = !questionWord.example;
+            document.querySelector("#quiz-translation").hidden = !questionWord.translation;
+
             document.querySelector("#quiz-explanation").hidden = false;
 
             nextButton.hidden = false;
@@ -370,6 +408,7 @@ function showQuiz() {
 
 // 모든 문제를 푼 뒤 결과 표시
 function showQuizResult() {
+    main.classList.remove("is-home");
     const wrongCount = quizWords.length - quizScore;
     const accuracy = Math.round(
         quizScore / quizWords.length * 100
@@ -433,3 +472,4 @@ function showQuizResult() {
 
 // 처음 접속했을 때 홈 화면 표시
 showHome();
+Learning.initNavigation(showHome);
