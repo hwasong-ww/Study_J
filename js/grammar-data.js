@@ -2437,4 +2437,627 @@ const grammarData = [{
         sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
         searchTerms: ["～上に"],
         examples: [{ japanese: "雨が降っている上に、風も吹いている。", reading: "あめがふっているうえに、かぜもふいている。", translation: "비가 오는 데다 바람도 불고 있다." }]
-    },{"id":"grammar-native-126","level":"N3","pattern":"～おそれがある","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～おそれがある"]},{"id":"grammar-native-129","level":"N3","pattern":"～一方だ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～一方だ"]},{"id":"grammar-native-130","level":"N3","pattern":"～がち","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～がち"]},{"id":"grammar-native-131","level":"N3","pattern":"～がる","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～がる"]},{"id":"grammar-native-132","level":"N3","pattern":"～ごとに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ごとに"]},{"id":"grammar-native-133","level":"N3","pattern":"～さ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～さ"]},{"id":"grammar-native-134","level":"N3","pattern":"～中","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～中"]},{"id":"grammar-native-135","level":"N3","pattern":"～だらけ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～だらけ"]},{"id":"grammar-native-137","level":"N3","pattern":"～というと・～といえば","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～というと・～といえば"]},{"id":"grammar-native-138","level":"N3","pattern":"～とすれば・～としたら","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～とすれば・～としたら"]},{"id":"grammar-native-140","level":"N3","pattern":"～にかぎり","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～にかぎり"]},{"id":"grammar-native-142","level":"N3","pattern":"～はもちろん","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":10,"image":"assets/source/n3_grammar-p010.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～はもちろん"]},{"id":"grammar-native-143","level":"N3","pattern":"～たとたん(に)","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～たとたん(に)"]},{"id":"grammar-native-144","level":"N3","pattern":"～まい","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～まい"]},{"id":"grammar-native-145","level":"N3","pattern":"～で","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～で"]},{"id":"grammar-native-146","level":"N3","pattern":"～に","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～に"]},{"id":"grammar-native-147","level":"N3","pattern":"～から","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～から"]},{"id":"grammar-native-149","level":"N3","pattern":"～かどうか","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～かどうか"]},{"id":"grammar-native-150","level":"N3","pattern":"～ので","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ので"]},{"id":"grammar-native-151","level":"N3","pattern":"～のに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":11,"image":"assets/source/n3_grammar-p011.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～のに"]},{"id":"grammar-native-152","level":"N3","pattern":"～でも","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～でも"]},{"id":"grammar-native-153","level":"N3","pattern":"～まで","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～まで"]},{"id":"grammar-native-154","level":"N3","pattern":"～までに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～までに"]},{"id":"grammar-native-155","level":"N3","pattern":"～くらい・～ぐらい","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～くらい・～ぐらい"]},{"id":"grammar-native-156","level":"N3","pattern":"～とか","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～とか"]},{"id":"grammar-native-157","level":"N3","pattern":"～こそ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～こそ"]},{"id":"grammar-native-158","level":"N3","pattern":"～ずつ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ずつ"]},{"id":"grammar-native-160","level":"N3","pattern":"～ほど","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ほど"]},{"id":"grammar-native-163","level":"N3","pattern":"～だけ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～だけ"]},{"id":"grammar-native-165","level":"N3","pattern":"～しか","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～しか"]},{"id":"grammar-native-166","level":"N3","pattern":"～など","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～など"]},{"id":"grammar-native-167","level":"N3","pattern":"～ばかり","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ばかり"]},{"id":"grammar-native-168","level":"N3","pattern":"～ばかりだ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":12,"image":"assets/source/n3_grammar-p012.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ばかりだ"]},{"id":"grammar-native-169","level":"N3","pattern":"～てばかり","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～てばかり"]},{"id":"grammar-native-170","level":"N3","pattern":"～ばかりでなく","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～ばかりでなく"]},{"id":"grammar-native-171","level":"N3","pattern":"～さえ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～さえ"]},{"id":"grammar-native-172","level":"N3","pattern":"～さえ～ば","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["～さえ～ば"]},{"id":"grammar-native-174","level":"N3","pattern":"もし","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["もし"]},{"id":"grammar-native-175","level":"N3","pattern":"どんなに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["どんなに"]},{"id":"grammar-native-176","level":"N3","pattern":"いくら","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["いくら"]},{"id":"grammar-native-177","level":"N3","pattern":"たとえ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["たとえ"]},{"id":"grammar-native-178","level":"N3","pattern":"いまにも","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["いまにも"]},{"id":"grammar-native-179","level":"N3","pattern":"たぶん","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["たぶん"]},{"id":"grammar-native-180","level":"N3","pattern":"まるで","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["まるで"]},{"id":"grammar-native-181","level":"N3","pattern":"もしかすると・もしかしたら","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["もしかすると・もしかしたら"]},{"id":"grammar-native-182","level":"N3","pattern":"きっと","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["きっと"]},{"id":"grammar-native-183","level":"N3","pattern":"ぜひ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":13,"image":"assets/source/n3_grammar-p013.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["ぜひ"]},{"id":"grammar-native-184","level":"N3","pattern":"あまり","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["あまり"]},{"id":"grammar-native-185","level":"N3","pattern":"まったく","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["まったく"]},{"id":"grammar-native-186","level":"N3","pattern":"ほとんど","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["ほとんど"]},{"id":"grammar-native-187","level":"N3","pattern":"なかなか","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["なかなか"]},{"id":"grammar-native-188","level":"N3","pattern":"決して","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["決して"]},{"id":"grammar-native-189","level":"N3","pattern":"めったに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["めったに"]},{"id":"grammar-native-190","level":"N3","pattern":"必ずしも","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["必ずしも"]},{"id":"grammar-native-191","level":"N3","pattern":"だから","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["だから"]},{"id":"grammar-native-192","level":"N3","pattern":"したがって","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["したがって"]},{"id":"grammar-native-193","level":"N3","pattern":"それで","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["それで"]},{"id":"grammar-native-194","level":"N3","pattern":"すると","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["すると"]},{"id":"grammar-native-195","level":"N3","pattern":"しかし","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["しかし"]},{"id":"grammar-native-196","level":"N3","pattern":"けれども","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["けれども"]},{"id":"grammar-native-197","level":"N3","pattern":"だが","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["だが"]},{"id":"grammar-native-198","level":"N3","pattern":"ところが","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["ところが"]},{"id":"grammar-native-199","level":"N3","pattern":"それなのに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":14,"image":"assets/source/n3_grammar-p014.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["それなのに"]},{"id":"grammar-native-200","level":"N3","pattern":"それでも・でも","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["それでも・でも"]},{"id":"grammar-native-201","level":"N3","pattern":"それに","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["それに"]},{"id":"grammar-native-202","level":"N3","pattern":"そのうえ","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["そのうえ"]},{"id":"grammar-native-203","level":"N3","pattern":"なぜなら","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["なぜなら"]},{"id":"grammar-native-204","level":"N3","pattern":"ところで","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["ところで"]},{"id":"grammar-native-205","level":"N3","pattern":"それでは・では","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["それでは・では"]},{"id":"grammar-native-206","level":"N3","pattern":"または","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["または"]},{"id":"grammar-native-207","level":"N3","pattern":"それとも","meaning":"","sources":[{"file":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","kind":"필수 문법·예문"}],"examples":[{"format":"source-page","sourceFile":"n3_grammar.pdf","pdfPage":15,"image":"assets/source/n3_grammar-p015.jpg","text":null,"translation":null}],"reviewStatus":"필수 문법 원본 표시","searchTerms":["それとも"]}];
+    },{
+          id: "grammar-native-126", level: "N3", pattern: "～おそれがある", meaning: "~할 우려가 있다",
+          connection: "동사 사전형 + おそれがある / 명사 + のおそれがある",
+          explanation: "좋지 않은 일이 일어날 가능성을 나타내요. 뉴스나 안내에서 자주 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～おそれがある"],
+          examples: [{ japanese: "今日は大雪のおそれがあります。", reading: "きょうはおおゆきのおそれがあります。", translation: "오늘은 폭설이 내릴 우려가 있습니다." }]
+      },
+      {
+          id: "grammar-native-129", level: "N3", pattern: "～一方だ", meaning: "계속 ~하기만 하다",
+          connection: "변화를 나타내는 동사 사전형 + 一方だ",
+          explanation: "변화가 한 방향으로 계속된다는 뜻이에요. 예문에서는 물가가 계속 올라요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～一方だ"],
+          examples: [{ japanese: "物価は上がる一方だ。", reading: "ぶっかはあがるいっぽうだ。", translation: "물가는 계속 오르기만 한다." }]
+      },
+      {
+          id: "grammar-native-130", level: "N3", pattern: "～がち", meaning: "자주 ~하다, ~하는 경향이 있다",
+          connection: "동사 ます형에서 ます를 뺀 형태 또는 명사 + がち",
+          explanation: "어떤 일이 자주 일어나거나 그런 상태가 되기 쉽다는 뜻이에요. 주로 바람직하지 않은 경향을 말해요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～がち"],
+          examples: [{ japanese: "最近、バスが遅れがちで困る。", reading: "さいきん、ばすがおくれがちでこまる。", translation: "요즘 버스가 자주 늦어서 곤란하다." }]
+      },
+      {
+          id: "grammar-native-131", level: "N3", pattern: "～がる", meaning: "~해하다, ~한 기색을 보이다",
+          connection: "감정·감각을 나타내는 일부 い형용사의 어간 또는 일부 な형용사의 어간 + がる / 동사 ます형 어간 + たがる",
+          explanation: "다른 사람이 겉으로 드러내는 감정이나 욕구를 말해요. 원본 예문의 遊びたがる [あそびたがる: 아소비타가루 / 놀고 싶어 하다]는 ～たがる 형태예요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～がる"],
+          examples: [{ japanese: "子どもはいつも外で遊びたがる。", reading: "こどもはいつもそとであそびたがる。", translation: "아이는 언제나 밖에서 놀고 싶어 한다." }]
+      },
+      {
+          id: "grammar-native-132", level: "N3", pattern: "～ごとに", meaning: "~마다",
+          connection: "기간·단위를 나타내는 명사 + ごとに / 동사 사전형 + ごとに",
+          explanation: "정해진 간격이나 같은 일이 반복될 때마다 어떤 일이 일어난다는 뜻이에요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～ごとに"],
+          examples: [{ japanese: "月ごとに料金を支払う。", reading: "つきごとにりょうきんをしはらう。", translation: "매달 요금을 낸다." }]
+      },
+      {
+          id: "grammar-native-133", level: "N3", pattern: "～さ", meaning: "~함, ~한 정도",
+          connection: "い형용사에서 끝의 い를 뺀 형태 또는 な형용사 어간 + さ",
+          explanation: "형용사가 나타내는 성질이나 정도를 명사로 만들어요. 広さ [ひろさ: 히로사 / 넓이]는 広い에서 온 말이에요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～さ"],
+          examples: [{ japanese: "この家の広さはどのくらいですか。", reading: "このいえのひろさはどのくらいですか。", translation: "이 집의 넓이는 어느 정도인가요?" }]
+      },
+      {
+          id: "grammar-native-134", level: "N3", pattern: "～中", meaning: "~전체, ~내내, ~중",
+          connection: "명사 + 中",
+          explanation: "世界中 [せかいじゅう: 세카이주우 / 전 세계]처럼 범위 전체를 나타낼 수 있어요. 会議中 [かいぎちゅう: 카이기추우 / 회의 중]처럼 진행 중인 상태에도 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～中"],
+          examples: [{ japanese: "わたしは世界中の切手を集めています。", reading: "わたしはせかいじゅうのきってをあつめています。", translation: "저는 전 세계의 우표를 모으고 있습니다." }]
+      },
+      {
+          id: "grammar-native-135", level: "N3", pattern: "～だらけ", meaning: "~투성이",
+          connection: "명사 + だらけ",
+          explanation: "어떤 것이 곳곳에 많다는 뜻이에요. 실수나 먼지처럼 달갑지 않은 것을 말할 때 자주 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～だらけ"],
+          examples: [{ japanese: "この作文は間違いだらけだ。", reading: "このさくぶんはまちがいだらけだ。", translation: "이 작문은 틀린 곳투성이다." }]
+      },
+      {
+          id: "grammar-native-137", level: "N3", pattern: "～というと・～といえば", meaning: "~라고 하면, ~라면",
+          connection: "화제로 삼을 말 + というと 또는 といえば",
+          explanation: "어떤 화제를 듣고 관련해서 떠오르는 것을 말할 때 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～というと・～といえば"],
+          examples: [{ japanese: "和食といえば、やっぱり寿司ですね。", reading: "わしょくといえば、やっぱりすしですね。", translation: "일식 하면 역시 초밥이죠." }]
+      },
+      {
+          id: "grammar-native-138", level: "N3", pattern: "～とすれば・～としたら", meaning: "~라고 가정하면",
+          connection: "보통형 + とすれば 또는 としたら",
+          explanation: "어떤 상황을 가정하고, 그 경우에 어떻게 할지 또는 어떤 결과가 나올지 말해요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～とすれば・～としたら"],
+          examples: [{ japanese: "今度引っ越すとすれば駅の近くがいい。", reading: "こんどひっこすとすればえきのちかくがいい。", translation: "이번에 이사한다면 역 근처가 좋겠다." }]
+      },
+      {
+          id: "grammar-native-140", level: "N3", pattern: "～にかぎり", meaning: "~에 한해, ~만",
+          connection: "대상·날짜·기간을 나타내는 명사 + にかぎり",
+          explanation: "규칙이나 혜택이 적용되는 대상을 한정해요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～にかぎり", "～に限り"],
+          examples: [{ japanese: "本日にかぎり、２０％割引します。", reading: "ほんじつにかぎり、にじゅっぱーせんとわりびきします。", translation: "오늘에 한해 20% 할인합니다." }]
+      },
+      {
+          id: "grammar-native-142", level: "N3", pattern: "～はもちろん", meaning: "~은 물론이고",
+          connection: "A + はもちろん、B + も",
+          explanation: "A는 당연히 해당하고, B도 해당한다고 말할 때 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 10, image: "assets/source/n3_grammar-p010.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～はもちろん"],
+          examples: [{ japanese: "復習はもちろん予習もしなければならない。", reading: "ふくしゅうはもちろんよしゅうもしなければならない。", translation: "복습은 물론 예습도 해야 한다." }]
+      },
+      {
+          id: "grammar-native-143", level: "N3", pattern: "～たとたん(に)", meaning: "~하자마자, ~한 순간",
+          connection: "동사 た형 + とたん(に)",
+          explanation: "앞의 일이 일어난 바로 그 순간에 다른 일이 갑자기 일어났음을 나타내요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～たとたん(に)"],
+          examples: [{ japanese: "私たちが家を出たとたん、雨が降りだした。", reading: "わたしたちがいえをでたとたん、あめがふりだした。", translation: "우리가 집을 나서자마자 비가 내리기 시작했다." }]
+      },
+      {
+          id: "grammar-native-144", level: "N3", pattern: "～まい", meaning: "~하지 않을 것이다, ~하지 않겠다",
+          connection: "5단 동사 사전형 + まい / 1단 동사는 사전형 또는 ます형 어간 + まい",
+          explanation: "앞으로 일어나지 않으리라는 추측이나, 어떤 행동을 하지 않겠다는 결심을 나타내요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～まい"],
+          examples: [
+              { japanese: "夕焼けがきれいだから、明日は雨は降るまい。", reading: "ゆうやけがきれいだから、あしたはあめはふるまい。", translation: "저녁노을이 아름다우니 내일은 비가 오지 않을 것이다." },
+              { japanese: "あんなまずいレストランには二度と行くまい。", reading: "あんなまずいれすとらんにはにどといくまい。", translation: "그렇게 맛없는 식당에는 두 번 다시 가지 않겠다." }
+          ]
+      },
+      {
+          id: "grammar-native-145", level: "N3", pattern: "～で", meaning: "~에서, ~로, ~때문에",
+          connection: "명사 + で",
+          explanation: "행동이 일어나는 장소, 원인, 수단, 재료 등을 표시해요. 첫 예문은 행동 장소, 둘째는 원인이에요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～で"],
+          examples: [
+              { japanese: "子どもが庭で遊んでいる。", reading: "こどもがにわであそんでいる。", translation: "아이가 정원에서 놀고 있다." },
+              { japanese: "試合は雨で中止になった。", reading: "しあいはあめでちゅうしになった。", translation: "경기는 비 때문에 취소됐다." }
+          ]
+      },
+      {
+          id: "grammar-native-146", level: "N3", pattern: "～に", meaning: "~에, ~에게",
+          connection: "명사 + に",
+          explanation: "존재 장소, 시간, 이동의 목적지, 행동이 향하는 대상 등을 표시해요. 첫 예문은 존재 장소, 둘째는 시간이야.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～に"],
+          examples: [
+              { japanese: "私の会社は東京にあります。", reading: "わたしのかいしゃはとうきょうにあります。", translation: "제가 다니는 회사는 도쿄에 있습니다." },
+              { japanese: "今日は朝５時に起きました。", reading: "きょうはあさごじにおきました。", translation: "오늘은 아침 5시에 일어났습니다." }
+          ]
+      },
+      {
+          id: "grammar-native-147", level: "N3", pattern: "～から", meaning: "~에서, ~부터, ~을 원료로",
+          connection: "출발점·출처·원료 등을 나타내는 명사 + から",
+          explanation: "시작점이나 출처를 표시해요. 예문에서는 술을 만드는 원료인 쌀을 가리켜요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～から"],
+          examples: [{ japanese: "米から酒を作る。", reading: "こめからさけをつくる。", translation: "쌀로 술을 만든다." }]
+      },
+      {
+          id: "grammar-native-149", level: "N3", pattern: "～かどうか", meaning: "~인지 아닌지",
+          connection: "보통형 + かどうか / 명사·な형용사의 현재 긍정형은 だ 없이 붙임",
+          explanation: "어떤 일이 사실인지, 어떤 조건이 맞는지 확실하지 않을 때 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～かどうか"],
+          examples: [{ japanese: "これでいいかどうかよく分かりません。", reading: "これでいいかどうかよくわかりません。", translation: "이대로 괜찮은지 잘 모르겠습니다." }]
+      },
+      {
+          id: "grammar-native-150", level: "N3", pattern: "～ので", meaning: "~해서, ~이기 때문에",
+          connection: "동사·い형용사 보통형 + ので / 명사·な형용사 어간 + なので",
+          explanation: "뒤의 행동이나 상황이 생긴 이유를 설명할 때 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～ので"],
+          examples: [{ japanese: "天気が悪かったので外出しなかった。", reading: "てんきがわるかったのでがいしゅつしなかった。", translation: "날씨가 나빠서 외출하지 않았다." }]
+      },
+      {
+          id: "grammar-native-151", level: "N3", pattern: "～のに", meaning: "~인데도, ~했는데도",
+          connection: "동사·い형용사 보통형 + のに / 명사·な형용사 어간 + なのに",
+          explanation: "앞의 사실로 기대했던 것과 다른 결과가 나왔을 때 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 11, image: "assets/source/n3_grammar-p011.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～のに"],
+          examples: [{ japanese: "薬を飲んだのに風邪がなおらない。", reading: "くすりをのんだのにかぜがなおらない。", translation: "약을 먹었는데도 감기가 낫지 않는다." }]
+      },
+      {
+          id: "grammar-native-152", level: "N3", pattern: "～でも", meaning: "~라도, 어느 ~이든",
+          connection: "명사 + でも / 의문사 + でも",
+          explanation: "명사 뒤에서는 선택의 예를 들 수 있어요. いつでも [いつでも: 이츠데모 / 언제든]처럼 의문사 뒤에서는 어느 경우든 해당한다는 뜻이에요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～でも"],
+          examples: [{ japanese: "あなたに会えるなら私はいつでもいいですよ。", reading: "あなたにあえるならわたしはいつでもいいですよ。", translation: "당신을 만날 수 있다면 저는 언제든 괜찮아요." }]
+      },
+      {
+          id: "grammar-native-153", level: "N3", pattern: "～まで", meaning: "~까지",
+          connection: "시간이나 장소를 나타내는 말 + まで",
+          explanation: "이동 범위의 끝이나 행동·상태가 계속되는 마지막 시점을 나타내요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～まで"],
+          examples: [{ japanese: "車でうちから会社まで３０分かかります。", reading: "くるまでうちからかいしゃまでさんじゅっぷんかかります。", translation: "차로 집에서 회사까지 30분 걸립니다." }]
+      },
+      {
+          id: "grammar-native-154", level: "N3", pattern: "～までに", meaning: "~까지, ~까지는",
+          connection: "기한을 나타내는 말 + までに",
+          explanation: "어떤 일을 끝내거나 한 번 실행해야 하는 마감 시점을 나타내요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～までに"],
+          examples: [{ japanese: "来週までにレポートを書くつもりだ。", reading: "らいしゅうまでにれぽーとをかくつもりだ。", translation: "다음 주까지 보고서를 쓸 생각이다." }]
+      },
+      {
+          id: "grammar-native-155", level: "N3", pattern: "～くらい・～ぐらい", meaning: "~정도, ~쯤",
+          connection: "수량 표현·명사·동사 보통형 + くらい 또는 ぐらい",
+          explanation: "대략적인 양이나 정도를 나타내요. 예문의 酒ぐらい [さけぐらい: 사케구라이 / 술 정도는]는 그 정도라면 괜찮다는 뉘앙스예요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～くらい・～ぐらい"],
+          examples: [{ japanese: "酒ぐらい飲んでもいいよ。", reading: "さけぐらいのんでもいいよ。", translation: "술 정도는 마셔도 돼." }]
+      },
+      {
+          id: "grammar-native-156", level: "N3", pattern: "～とか", meaning: "~라든가, ~같은 것",
+          connection: "명사·동사 보통형 + とか",
+          explanation: "여러 가지 중 일부를 예로 들어 나열해요. 일상 대화에서 자주 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～とか"],
+          examples: [{ japanese: "デパートでコートとかネクタイとか、いろいろ買いました。", reading: "でぱーとでこーととかねくたいとか、いろいろかいました。", translation: "백화점에서 코트라든가 넥타이라든가 여러 가지를 샀습니다." }]
+      },
+      {
+          id: "grammar-native-157", level: "N3", pattern: "～こそ", meaning: "~야말로, 바로 ~",
+          connection: "강조할 말 + こそ",
+          explanation: "여러 가능성 중 특히 그 대상을 강조해요. こちらこそ [こちらこそ: 코치라코소 / 저야말로]는 인사나 감사에 답할 때 자주 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～こそ"],
+          examples: [{ japanese: "こちらこそよろしくお願いします。", reading: "こちらこそよろしくおねがいします。", translation: "저야말로 잘 부탁드립니다." }]
+      },
+      {
+          id: "grammar-native-158", level: "N3", pattern: "～ずつ", meaning: "~씩",
+          connection: "수량 표현 + ずつ",
+          explanation: "같은 양을 각각 나누거나 일정한 양만큼 반복할 때 써요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～ずつ"],
+          examples: [{ japanese: "みんなに３個ずつくばる。", reading: "みんなにさんこずつくばる。", translation: "모두에게 세 개씩 나눠 준다." }]
+      },
+      {
+          id: "grammar-native-160", level: "N3", pattern: "～ほど", meaning: "~할 정도로, ~할 만큼",
+          connection: "정도의 기준이 되는 명사나 동사 보통형 + ほど",
+          explanation: "상태가 어느 정도인지 구체적인 기준을 들어 설명해요. 예문은 식사도 못 할 만큼 피곤했다는 뜻이에요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～ほど"],
+          examples: [{ japanese: "ひどく疲れていて食事もできないほどだ。", reading: "ひどくつかれていてしょくじもできないほどだ。", translation: "몹시 피곤해서 식사도 할 수 없을 정도다." }]
+      },
+      {
+          id: "grammar-native-163", level: "N3", pattern: "～だけ", meaning: "~만, ~만큼",
+          connection: "명사·수량 표현·동사 보통형 + だけ",
+          explanation: "대상이나 범위를 한정할 때 써요. 첫 예문은 두 사람만, 둘째는 이 정도의 양을 뜻해요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～だけ"],
+          examples: [
+              { japanese: "二人だけで話したいことがあります。", reading: "ふたりだけではなしたいことがあります。", translation: "둘이서만 이야기하고 싶은 게 있습니다." },
+              { japanese: "これだけあれば十分だ。", reading: "これだけあればじゅうぶんだ。", translation: "이 정도 있으면 충분하다." }
+          ]
+      },
+      {
+          id: "grammar-native-165", level: "N3", pattern: "～しか", meaning: "~밖에 없다, ~밖에 하지 않는다",
+          connection: "명사·수량 표현 + しか + 부정 표현",
+          explanation: "앞에 제시한 범위로 한정한다는 뜻이에요. 뒤에는 ない처럼 부정을 나타내는 표현이 와요.",
+          sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+          searchTerms: ["～しか"],
+          examples: [{ japanese: "試験まであと一週間しかない。", reading: "しけんまであといっしゅうかんしかない。", translation: "시험까지 일주일밖에 남지 않았다." }]
+      },{
+            id: "grammar-native-166", level: "N3", pattern: "～など", meaning: "~등, ~같은 것",
+            connection: "예를 드는 명사 + など / AやBなど",
+            explanation: "여러 대상 중 일부만 예로 들 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～など"],
+            examples: [{ japanese: "東京には大きなビルやホテル、車などがたくさんあります。", reading: "とうきょうにはおおきなびるやほてる、くるまなどがたくさんあります。", translation: "도쿄에는 큰 빌딩이나 호텔, 자동차 등이 많습니다." }]
+        },
+        {
+            id: "grammar-native-167", level: "N3", pattern: "～ばかり", meaning: "~만, 온통 ~",
+            connection: "명사 + ばかり",
+            explanation: "한 종류에 치우쳐 있다는 뜻이에요. 예문에서는 매일 비만 온다고 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～ばかり"],
+            examples: [{ japanese: "毎日雨ばかり降っています。", reading: "まいにちあめばかりふっています。", translation: "매일 비만 내리고 있습니다." }]
+        },
+        {
+            id: "grammar-native-168", level: "N3", pattern: "～ばかりだ", meaning: "막 ~했다, ~한 지 얼마 안 됐다",
+            connection: "동사 た형 + ばかりだ",
+            explanation: "말하는 사람이 어떤 일이 일어난 지 얼마 안 됐다고 느낄 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 12, image: "assets/source/n3_grammar-p012.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～ばかりだ", "～たばかりだ"],
+            examples: [{ japanese: "今ご飯ができたばかりです。", reading: "いまごはんができたばかりです。", translation: "지금 막 밥이 다 됐습니다." }]
+        },
+        {
+            id: "grammar-native-169", level: "N3", pattern: "～てばかり", meaning: "~하기만 하다",
+            connection: "동사 て형 + ばかりいる",
+            explanation: "한 행동만 반복한다고 말할 때 써요. 불만이 담기는 경우가 많아요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～てばかり"],
+            examples: [{ japanese: "あの人はいつも怒ってばかりいる。", reading: "あのひとはいつもおこってばかりいる。", translation: "저 사람은 늘 화만 낸다." }]
+        },
+        {
+            id: "grammar-native-170", level: "N3", pattern: "～ばかりでなく", meaning: "~뿐만 아니라",
+            connection: "명사 또는 동사·い형용사 보통형 + ばかりでなく",
+            explanation: "앞의 사실에 다른 사실을 덧붙여요. 뒤에 も가 자주 나와요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～ばかりでなく"],
+            examples: [{ japanese: "あのレストランは高いばかりでなく味もよくない。", reading: "あのれすとらんはたかいばかりでなくあじもよくない。", translation: "저 식당은 비쌀 뿐만 아니라 맛도 별로다." }]
+        },
+        {
+            id: "grammar-native-171", level: "N3", pattern: "～さえ", meaning: "~조차, ~마저",
+            connection: "강조할 명사 + さえ",
+            explanation: "극단적인 예를 들어 상황을 강조해요. 예문은 식사할 시간조차 없다는 뜻이에요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～さえ"],
+            examples: [{ japanese: "仕事が忙しくて、食事をする時間さえない。", reading: "しごとがいそがしくて、しょくじをするじかんさえない。", translation: "일이 바빠서 식사할 시간조차 없다." }]
+        },
+        {
+            id: "grammar-native-172", level: "N3", pattern: "～さえ～ば", meaning: "~만 하면, ~만 충족되면",
+            connection: "명사 + さえ + 조건형 / 동사 ます형 어간 + さえすれば",
+            explanation: "한 가지 조건만 충족되면 충분하다고 말할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["～さえ～ば"],
+            examples: [{ japanese: "天気さえよければ、楽しいハイキングになるだろう。", reading: "てんきさえよければ、たのしいはいきんぐになるだろう。", translation: "날씨만 좋으면 즐거운 하이킹이 될 것이다." }]
+        },
+        {
+            id: "grammar-native-174", level: "N3", pattern: "もし", meaning: "만약",
+            connection: "もし + 조건절(～たら, ～ば, ～なら 등)",
+            explanation: "아직 정해지지 않은 상황을 가정할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["もし"],
+            examples: [{ japanese: "もし、雨が降ったら行きません。", reading: "もし、あめがふったらいきません。", translation: "만약 비가 오면 가지 않겠습니다." }]
+        },
+        {
+            id: "grammar-native-175", level: "N3", pattern: "どんなに", meaning: "아무리, 얼마나",
+            connection: "どんなに + ～ても / ～でも",
+            explanation: "정도가 아무리 커져도 결과가 달라지지 않는다고 말할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["どんなに"],
+            examples: [{ japanese: "どんなに練習しても、テニスがうまくなりません。", reading: "どんなにれんしゅうしても、てにすがうまくなりません。", translation: "아무리 연습해도 테니스 실력이 늘지 않습니다." }]
+        },
+        {
+            id: "grammar-native-176", level: "N3", pattern: "いくら", meaning: "아무리",
+            connection: "いくら + ～ても / ～でも",
+            explanation: "양이나 정도가 아무리 커도 결과는 같다는 뜻이에요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["いくら"],
+            examples: [{ japanese: "いくらたくさん食べても、彼女は体重が増えない。", reading: "いくらたくさんたべても、かのじょはたいじゅうがふえない。", translation: "아무리 많이 먹어도 그녀는 체중이 늘지 않는다." }]
+        },
+        {
+            id: "grammar-native-177", level: "N3", pattern: "たとえ", meaning: "설령, 비록",
+            connection: "たとえ + ～ても / ～でも",
+            explanation: "어떤 상황이 실제로 일어난다고 가정해도 뒤의 판단이나 행동이 달라지지 않는다고 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["たとえ"],
+            examples: [{ japanese: "たとえ雨が降っても行かなければならない。", reading: "たとえあめがふってもいかなければならない。", translation: "설령 비가 와도 가야 한다." }]
+        },
+        {
+            id: "grammar-native-178", level: "N3", pattern: "いまにも", meaning: "금방이라도, 당장이라도",
+            connection: "いまにも + 동사 ます형 어간 + そうだ",
+            explanation: "어떤 일이 바로 일어날 것처럼 보일 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["いまにも", "今にも"],
+            examples: [{ japanese: "いまにも雨が降り出しそうな天気だ。", reading: "いまにもあめがふりだしそうなてんきだ。", translation: "금방이라도 비가 내리기 시작할 것 같은 날씨다." }]
+        },
+        {
+            id: "grammar-native-179", level: "N3", pattern: "たぶん", meaning: "아마",
+            connection: "たぶん + ～だろう / ～でしょう 등",
+            explanation: "확실하지는 않지만 그럴 가능성이 높다고 생각할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["たぶん", "多分"],
+            examples: [{ japanese: "彼が言ったことは、たぶん本当だろう。", reading: "かれがいったことは、たぶんほんとうだろう。", translation: "그가 한 말은 아마 사실일 것이다." }]
+        },
+        {
+            id: "grammar-native-180", level: "N3", pattern: "まるで", meaning: "마치, 꼭 ~처럼",
+            connection: "まるで + ～ようだ / ～ように / ～みたいだ 등",
+            explanation: "다른 대상에 빗대어 그 모습이나 느낌을 강조해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["まるで"],
+            examples: [{ japanese: "彼はまるでお金持ちのように暮らしている。", reading: "かれはまるでおかねもちのようにくらしている。", translation: "그는 마치 부자처럼 살고 있다." }]
+        },
+        {
+            id: "grammar-native-181", level: "N3", pattern: "もしかすると・もしかしたら", meaning: "어쩌면, 혹시",
+            connection: "もしかすると 또는 もしかしたら + ～かもしれない 등",
+            explanation: "확실하지 않은 가능성을 조심스럽게 말할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["もしかすると・もしかしたら", "もしかすると", "もしかしたら"],
+            examples: [{ japanese: "もしかしたら彼は来ないかもしれない。", reading: "もしかしたらかれはこないかもしれない。", translation: "어쩌면 그는 오지 않을지도 모른다." }]
+        },
+        {
+            id: "grammar-native-182", level: "N3", pattern: "きっと", meaning: "틀림없이, 분명",
+            connection: "きっと + 예상이나 확신을 나타내는 문장",
+            explanation: "그럴 가능성이 높다고 확신을 담아 말할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["きっと"],
+            examples: [{ japanese: "明日はきっと大雨が降るだろう。", reading: "あしたはきっとおおあめがふるだろう。", translation: "내일은 틀림없이 큰비가 내릴 것이다." }]
+        },
+        {
+            id: "grammar-native-183", level: "N3", pattern: "ぜひ", meaning: "꼭, 부디",
+            connection: "ぜひ + ～てください / ～たい 등",
+            explanation: "권유나 부탁, 자신의 바람을 강조할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 13, image: "assets/source/n3_grammar-p013.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["ぜひ", "是非"],
+            examples: [{ japanese: "ぜひ、また遊びに来てください。", reading: "ぜひ、またあそびにきてください。", translation: "꼭 또 놀러 오세요." }]
+        },
+        {
+            id: "grammar-native-184", level: "N3", pattern: "あまり", meaning: "그다지, 별로",
+            connection: "あまり + 부정 표현",
+            explanation: "행동의 빈도나 상태의 정도가 높지 않다고 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["あまり"],
+            examples: [{ japanese: "弟は最近テレビばかり見て、あまり勉強しません。", reading: "おとうとはさいきんてれびばかりみて、あまりべんきょうしません。", translation: "남동생은 요즘 텔레비전만 보고 공부는 별로 하지 않습니다." }]
+        },
+        {
+            id: "grammar-native-185", level: "N3", pattern: "まったく", meaning: "전혀, 완전히",
+            connection: "まったく + 부정 표현이면 ‘전혀 ~않다’",
+            explanation: "부정과 함께 쓰면 정도가 전혀 없다는 뜻을 강조해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["まったく", "全く"],
+            examples: [{ japanese: "彼はその知らせをまったく知らなかった。", reading: "かれはそのしらせをまったくしらなかった。", translation: "그는 그 소식을 전혀 몰랐다." }]
+        },
+        {
+            id: "grammar-native-186", level: "N3", pattern: "ほとんど", meaning: "거의, 대부분",
+            connection: "ほとんど + 긍정 또는 부정 표현",
+            explanation: "긍정과 쓰면 대부분에 해당한다는 뜻이고, 부정과 쓰면 거의 없다는 뜻이에요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["ほとんど"],
+            examples: [{ japanese: "彼は友だちがほとんどいない。", reading: "かれはともだちがほとんどいない。", translation: "그는 친구가 거의 없다." }]
+        },
+        {
+            id: "grammar-native-187", level: "N3", pattern: "なかなか", meaning: "좀처럼, 꽤",
+            connection: "なかなか + 부정 표현이면 ‘좀처럼 ~않다’",
+            explanation: "부정과 쓰면 기대한 일이 쉽게 일어나지 않는다는 뜻이에요. 긍정과 쓰면 ‘꽤’라는 뜻도 돼요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["なかなか"],
+            examples: [{ japanese: "風邪がなかなか治らない。", reading: "かぜがなかなかなおらない。", translation: "감기가 좀처럼 낫지 않는다." }]
+        },
+        {
+            id: "grammar-native-188", level: "N3", pattern: "決して", meaning: "결코, 절대로",
+            connection: "決して + ～ない / ～ません 등",
+            explanation: "부정하는 뜻이나 하지 않겠다는 의지를 강하게 나타내요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["決して", "けっして"],
+            examples: [{ japanese: "ご親切はけっして忘れません。", reading: "ごしんせつはけっしてわすれません。", translation: "베풀어 주신 친절은 결코 잊지 않겠습니다." }]
+        },
+        {
+            id: "grammar-native-189", level: "N3", pattern: "めったに", meaning: "좀처럼, 거의",
+            connection: "めったに + 부정 표현",
+            explanation: "어떤 일이 일어나는 빈도가 매우 낮다고 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["めったに"],
+            examples: [{ japanese: "彼はめったに風邪をひきません。", reading: "かれはめったにかぜをひきません。", translation: "그는 좀처럼 감기에 걸리지 않습니다." }]
+        },
+        {
+            id: "grammar-native-190", level: "N3", pattern: "必ずしも", meaning: "반드시 ~인 것은 아니다",
+            connection: "必ずしも + 부정 표현",
+            explanation: "모든 경우에 그렇다고 단정할 수 없음을 나타내요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["必ずしも", "かならずしも"],
+            examples: [{ japanese: "高い時計がかならずしもよい時計だとは言えない。", reading: "たかいとけいがかならずしもよいとけいだとはいえない。", translation: "비싼 시계가 반드시 좋은 시계라고는 할 수 없다." }]
+        },
+        {
+            id: "grammar-native-191", level: "N3", pattern: "だから", meaning: "그래서, 그러니까",
+            connection: "이유를 말한 문장 + だから + 결과·판단·지시",
+            explanation: "앞의 내용을 이유로 뒤에 결과를 말하거나 상대에게 행동을 권할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["だから"],
+            examples: [{ japanese: "もうすぐ試験です。だから、もっと勉強しなさい。", reading: "もうすぐしけんです。だから、もっとべんきょうしなさい。", translation: "곧 시험이에요. 그러니까 공부를 더 하세요." }]
+        },
+        {
+            id: "grammar-native-192", level: "N3", pattern: "したがって", meaning: "따라서, 그러므로",
+            connection: "근거나 사실을 말한 문장 + したがって + 결론",
+            explanation: "앞의 사실에서 이어지는 결론을 제시해요. 설명문이나 격식 있는 글에서 자주 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["したがって", "従って"],
+            examples: [{ japanese: "大都市は車が多い。したがって、事故も多い。", reading: "だいとしはくるまがおおい。したがって、じこもおおい。", translation: "대도시에는 차가 많다. 따라서 사고도 많다." }]
+        },
+        {
+            id: "grammar-native-193", level: "N3", pattern: "それで", meaning: "그래서, 그 때문에",
+            connection: "원인이 되는 문장 + それで + 결과를 말하는 문장",
+            explanation: "앞의 일 때문에 실제로 어떤 결과가 생겼거나 어떤 행동을 했는지 설명해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["それで"],
+            examples: [{ japanese: "国から両親が来た。それで駅へ迎えに行った。", reading: "くにからりょうしんがきた。それでえきへむかえにいった。", translation: "부모님이 고국에서 오셨다. 그래서 역으로 마중을 나갔다." }]
+        },
+        {
+            id: "grammar-native-194", level: "N3", pattern: "すると", meaning: "그러자, 그랬더니",
+            connection: "앞 사건을 말한 문장 + すると + 뒤이어 일어난 일",
+            explanation: "앞의 행동이나 사건 직후에 일어나거나 알게 된 일을 이어서 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["すると"],
+            examples: [{ japanese: "ドアを開けた。すると、涼しい風が入ってきた。", reading: "どあをあけた。すると、すずしいかぜがはいってきた。", translation: "문을 열었다. 그러자 시원한 바람이 들어왔다." }]
+        },
+        {
+            id: "grammar-native-195", level: "N3", pattern: "しかし", meaning: "그러나, 하지만",
+            connection: "앞 문장 + しかし + 대비되는 문장",
+            explanation: "앞의 사실이나 생각과 대비되는 내용을 이어 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["しかし"],
+            examples: [{ japanese: "あまり行きたくない。しかし、行かなければならない。", reading: "あまりいきたくない。しかし、いかなければならない。", translation: "별로 가고 싶지 않다. 하지만 가야 한다." }]
+        },
+        {
+            id: "grammar-native-196", level: "N3", pattern: "けれども", meaning: "하지만, 그렇지만",
+            connection: "문장 앞의 けれども / 절 뒤의 ～けれども",
+            explanation: "앞의 내용과 다른 방향의 이야기를 이어 줘요. 예문에서는 어렵지만 해 보고 싶다고 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["けれども"],
+            examples: [{ japanese: "どうしてもわからない。けれども、やってみたい。", reading: "どうしてもわからない。けれども、やってみたい。", translation: "아무리 해도 모르겠다. 그렇지만 해 보고 싶다." }]
+        },
+        {
+            id: "grammar-native-197", level: "N3", pattern: "だが", meaning: "그러나, 하지만",
+            connection: "앞 문장 + だが + 대비되는 문장",
+            explanation: "앞의 내용과 대조되는 사실을 이어 말해요. 예문에서는 여행을 가고 싶지만 시간이 없다고 말해요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["だが"],
+            examples: [{
+                japanese: "旅行に行きたい。だが、今は時間がない。",
+                reading: "りょこうにいきたい。だが、いまはじかんがない。",
+                translation: "여행을 가고 싶다. 하지만 지금은 시간이 없다."
+            }]
+        },
+        {
+            id: "grammar-native-198", level: "N3", pattern: "ところが", meaning: "그런데, 뜻밖에도",
+            connection: "앞 문장 + ところが + 예상과 다른 결과",
+            explanation: "어떤 일을 했거나 예상했는데 실제 결과가 달랐을 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["ところが"],
+            examples: [{
+                japanese: "部長に電話した。ところが、会議中で話すことができなかった。",
+                reading: "ぶちょうにでんわした。ところが、かいぎちゅうではなすことができなかった。",
+                translation: "부장님께 전화했다. 그런데 회의 중이어서 이야기를 나눌 수 없었다."
+            }]
+        },
+        {
+            id: "grammar-native-199", level: "N3", pattern: "それなのに", meaning: "그런데도, 그럼에도",
+            connection: "앞 문장 + それなのに + 기대와 다른 결과",
+            explanation: "앞의 상황을 보면 기대할 만한 결과가 나오지 않았을 때 써요. 놀라움이나 아쉬움이 담길 수 있어요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 14, image: "assets/source/n3_grammar-p014.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["それなのに"],
+            examples: [{
+                japanese: "彼に何回も手紙を書いた。それなのに、一度も返事をくれない。",
+                reading: "かれになんかいもてがみをかいた。それなのに、いちどもへんじをくれない。",
+                translation: "그에게 여러 번 편지를 썼다. 그런데도 한 번도 답장을 주지 않는다."
+            }]
+        },
+        {
+            id: "grammar-native-200", level: "N3", pattern: "それでも・でも", meaning: "그래도, 하지만",
+            connection: "앞 문장 + それでも 또는 でも + 이어지는 문장",
+            explanation: "それでも는 앞의 사정이 있어도 행동이나 판단이 달라지지 않음을 나타내요. でも는 회화에서 앞말과 대비되는 내용을 이을 때 널리 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["それでも・でも", "それでも", "でも"],
+            examples: [{
+                japanese: "みなが二人の結婚を反対した。それでも二人は結婚した。",
+                reading: "みながふたりのけっこんをはんたいした。それでもふたりはけっこんした。",
+                translation: "모두가 두 사람의 결혼을 반대했다. 그래도 두 사람은 결혼했다."
+            }]
+        },
+        {
+            id: "grammar-native-201", level: "N3", pattern: "それに", meaning: "게다가, 그뿐 아니라",
+            connection: "앞 문장 + それに + 덧붙일 내용",
+            explanation: "같은 대상에 대한 특징이나 이유를 하나 더 보탤 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["それに"],
+            examples: [{
+                japanese: "この店は安い。それに味がいい。",
+                reading: "このみせはやすい。それにあじがいい。",
+                translation: "이 가게는 가격이 저렴하다. 게다가 맛도 좋다."
+            }]
+        },
+        {
+            id: "grammar-native-202", level: "N3", pattern: "そのうえ", meaning: "게다가, 그 위에",
+            connection: "앞 문장이나 절 + そのうえ + 덧붙일 사실",
+            explanation: "이미 말한 특징이나 상황에 또 하나의 사실을 더해요. 좋은 점과 나쁜 점을 각각 덧붙일 때 모두 쓸 수 있어요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["そのうえ", "その上"],
+            examples: [{
+                japanese: "彼女はかわいらしく、そのうえ、とても親切だ。",
+                reading: "かのじょはかわいらしく、そのうえ、とてもしんせつだ。",
+                translation: "그녀는 사랑스럽고, 게다가 아주 친절하다."
+            }]
+        },
+        {
+            id: "grammar-native-203", level: "N3", pattern: "なぜなら", meaning: "왜냐하면",
+            connection: "주장·결론 + なぜなら + 이유 + からだ",
+            explanation: "먼저 말한 주장이나 행동에 대해 뒤에서 이유를 설명할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["なぜなら"],
+            examples: [{
+                japanese: "私は山に登る。なぜならそれがそこにあるからだ。",
+                reading: "わたしはやまにのぼる。なぜならそれがそこにあるからだ。",
+                translation: "나는 산에 오른다. 왜냐하면 산이 거기에 있기 때문이다."
+            }]
+        },
+        {
+            id: "grammar-native-204", level: "N3", pattern: "ところで", meaning: "그런데, 그건 그렇고",
+            connection: "앞 이야기를 마친 뒤 + ところで + 새 화제",
+            explanation: "대화에서 다른 이야기를 꺼내거나 새 질문을 할 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["ところで"],
+            examples: [{
+                japanese: "もうすぐ夏休みだね。ところで、夏休みに田舎へ帰るの？",
+                reading: "もうすぐなつやすみだね。ところで、なつやすみにいなかへかえるの？",
+                translation: "곧 여름방학이네. 그런데 여름방학에 고향에 갈 거야?"
+            }]
+        },
+        {
+            id: "grammar-native-205", level: "N3", pattern: "それでは・では", meaning: "그럼, 그러면",
+            connection: "앞 상황이나 이야기를 정리한 뒤 + それでは 또는 では",
+            explanation: "이야기를 마무리하거나 다음 순서로 넘어갈 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["それでは・では", "それでは", "では"],
+            examples: [{
+                japanese: "みなさん。いいですか。それでは次の問題に移りましょう。",
+                reading: "みなさん。いいですか。それではつぎのもんだいにうつりましょう。",
+                translation: "여러분, 준비됐나요? 그럼 다음 문제로 넘어갑시다."
+            }]
+        },
+        {
+            id: "grammar-native-206", level: "N3", pattern: "または", meaning: "또는, 혹은",
+            connection: "선택지 A + または + 선택지 B",
+            explanation: "둘 중 하나를 선택할 수 있음을 나타내요. 안내문이나 지시문에서도 자주 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["または"],
+            examples: [{
+                japanese: "黒または青のボールペンで書いてください。",
+                reading: "くろまたはあおのぼーるぺんでかいてください。",
+                translation: "검은색 또는 파란색 볼펜으로 써 주세요."
+            }]
+        },
+        {
+            id: "grammar-native-207", level: "N3", pattern: "それとも", meaning: "아니면, 또는",
+            connection: "첫 번째 선택을 묻는 질문 + それとも + 두 번째 선택을 묻는 질문",
+            explanation: "상대에게 두 선택지 중 어느 쪽을 원하는지 물을 때 써요.",
+            sources: [{ file: "n3_grammar.pdf", pdfPage: 15, image: "assets/source/n3_grammar-p015.jpg", kind: "필수 문법·예문" }],
+            searchTerms: ["それとも"],
+            examples: [{
+                japanese: "コーヒーにしますか。それとも紅茶にしますか。",
+                reading: "こーひーにしますか。それともこうちゃにしますか。",
+                translation: "커피로 하시겠어요? 아니면 홍차로 하시겠어요?"
+            }]
+        }
+    ];
