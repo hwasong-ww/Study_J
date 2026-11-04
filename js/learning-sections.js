@@ -88,9 +88,33 @@ const Learning = (() => {
     }
     function showGrammar(item) {
         begin('문법·예문',grammarList);el('h3',item.pattern).lang='ja';if(item.meaning)el('p',item.meaning);
+        if (item.connection) {
+            el("h4", "접속 방법");
+            el("p", item.connection);
+        }
+
+        if (item.explanation) {
+            el("h4", "설명");
+            el("p", item.explanation);
+        }
+
+        const textExamples = (item.examples || []).filter(example => example.japanese);
+
+        if (textExamples.length > 0) {
+            el("h4", "예문");
+
+            for (const example of textExamples) {
+                el("p", example.japanese).lang = "ja";
+                el("p", example.reading).lang = "ja";
+                el("p", example.translation);
+            }
+
+            sourceDetails(item.sources);
+            return;
+        }
         el('p','아래 원본에서 문법 설명과 해당 예문·해석을 함께 확인하세요. 이미지를 누르면 확대할 수 있습니다.');
         for(const source of item.sources){el('h4',`${source.file} · PDF ${source.pdfPage}쪽`);sourceImage(source.image,`${item.pattern}의 문법 설명과 예문 원본`)}
-    }
+    }// showGrammar 함수 끝
     function wordLibrary() {
         list('단어 자료',words.filter(matchesLevel),item=>`${item.word} [${item.reading}] ${item.meaning}`,showWordDetail,'표기·읽기·뜻만 표시합니다. 원본 대조 전 항목은 원본을 확인하고 수정할 수 있습니다.');
         button('새 단어 추가',()=>wordEditor(null,wordLibrary));button('단어 JSON 내보내기',exportWords);
