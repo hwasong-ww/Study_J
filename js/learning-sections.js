@@ -165,12 +165,55 @@ const Learning = (() => {
         const saved=readStudyJJSON('studyJ-reading-status',{});
         function render() {
             const {passage,question}=tasks[index];begin(`독해 ${question.number}번`,readingHome);el('p',`${passage.title} · ${index+1} / ${tasks.length}`);
-            for(const page of passage.pages)sourceImage(page.image,`${passage.title} 지문·문제 ${page.pdfPage}쪽`);
+            if (passage.passageText?.length) {
+                for (const paragraph of passage.passageText) {
+                    el('p', paragraph).lang = 'ja';
+                }
+            } else {
+                for (const page of passage.pages) {
+                    sourceImage(page.image, `${passage.title} 지문·문제 ${page.pdfPage}쪽`);
+                }
+            }
+
+            if (question.prompt && question.choices?.length) {
+                el('h3', question.prompt).lang = 'ja';
+
+                const choices = el('ol');
+                for (const choice of question.choices) {
+                    el('li', choice, choices).lang = 'ja';
+                }
+            }
             const area=el('div');area.className='card-navigation';const result=el('p','');result.setAttribute('role','status');let answered=false;
             for(let option=1;option<=4;option++)button(String(option),()=>{
                 if(answered)return;answered=true;const correct=option===question.answer;answers.push({id:question.id,number:question.number,selected:option,answer:question.answer,correct});
                 saved[question.id]={selected:option,correct,updatedAt:new Date().toISOString()};localStorage.setItem('studyJ-reading-status',JSON.stringify(saved));
                 result.textContent=correct?'정답입니다!':`오답입니다. 정답: ${question.answer}번`;
+                const review = el('section');
+                result.after(review);
+
+                const translation = question.passageTranslation || passage.passageTranslation;
+                const vocabulary = question.vocabulary || passage.vocabulary;
+
+                if (translation?.length) {
+                    el('h3', '지문 해석', review);
+                    for (const paragraph of translation) {
+                        el('p', paragraph, review);
+                    }
+                }
+
+                if (question.explanation) {
+                    el('h3', '정답 해설', review);
+                    el('p', question.explanation, review);
+                }
+
+                if (vocabulary?.length) {
+                    el('h3', '단어', review);
+                    const vocabularyList = el('ul', '', review);
+
+                    for (const { word, reading, pronunciation, meaning } of vocabulary) {
+                        el('li', `${word} [${reading}: ${pronunciation} / ${meaning}]`, vocabularyList);
+                    }
+                }
                 area.querySelectorAll('button').forEach(node=>node.disabled=true);
                 const details=el('details');el('summary','이 회차 독해 해설·정답표 보기',details);sourceImage(passage.answerKey.image,`제${passage.test}회 정답표`,details);
                 for(const page of passage.explanationPages)sourceImage(page.image,`독해 해설 ${page.pdfPage}쪽`,details);
